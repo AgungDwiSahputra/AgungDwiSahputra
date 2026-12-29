@@ -13,11 +13,11 @@ const navItems = [
 ---
 
 <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="navbar" data-pagefind-ignore>
-  <nav class="border-b border-white/5 px-4 sm:px-6 lg:px-8 navbar-bg" aria-label="Navigasi utama">
+  <nav class="border-b border-white/5 px-4 sm:px-6 lg:px-8 navbar-bg" aria-label="Navigasi utama" data-label-id="Navigasi utama" data-label-en="Main navigation">
     <div class="max-w-6xl mx-auto flex items-center justify-between h-16">
 
       <!-- Brand -->
-      <a href={base || '/'} class="text-white font-bold text-lg tracking-tight hover:text-blue-400 transition-colors" aria-label="Agung Dwi Sahputra - Beranda">
+      <a href={base || '/'} class="text-white font-bold text-lg tracking-tight hover:text-blue-400 transition-colors" aria-label="Agung Dwi Sahputra - Beranda" data-label-id="Agung Dwi Sahputra - Beranda" data-label-en="Agung Dwi Sahputra - Home">
         <span class="gradient-text">Agung</span>
       </a>
 
@@ -43,6 +43,8 @@ const navItems = [
           onclick="window.toggleLang?.()"
           class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-white/50 hover:text-white border border-white/10 hover:border-white/20 hover:bg-white/5 transition-all tracking-wider"
           aria-label="Toggle bahasa / Toggle language"
+          data-label-id="Toggle bahasa / Toggle language"
+          data-label-en="Toggle language"
           title="Switch language"
         >
           EN
@@ -68,6 +70,8 @@ const navItems = [
           id="mobile-search-trigger"
           class="p-2 rounded-lg text-white/50 hover:text-white hover:bg-white/5 transition-all"
           aria-label="Cari konten"
+          data-label-id="Cari konten"
+          data-label-en="Search content"
         >
           <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0"/>
@@ -79,6 +83,8 @@ const navItems = [
           id="menu-toggle"
           class="p-2 rounded-lg text-white/65 hover:text-white hover:bg-white/5 transition-all"
           aria-label="Buka menu navigasi"
+          data-label-id="Buka menu navigasi"
+          data-label-en="Open navigation menu"
           aria-expanded="false"
           aria-controls="mobile-menu"
         >
@@ -90,7 +96,7 @@ const navItems = [
     </div>
 
     <!-- Mobile menu -->
-    <div id="mobile-menu" class="md:hidden hidden border-t border-white/8 py-3" role="menu" aria-label="Menu mobile">
+    <div id="mobile-menu" class="md:hidden hidden border-t border-white/8 py-3" role="menu" aria-label="Menu mobile" data-label-id="Menu mobile" data-label-en="Mobile menu">
       {navItems.map(item => (
         <a href={item.href} class="block px-4 py-3 text-sm text-white/65 hover:text-white hover:bg-white/5 rounded-lg transition-all" role="menuitem" data-i18n={item.key}>
           {item.label}
@@ -107,6 +113,8 @@ const navItems = [
           onclick="window.toggleLang?.()"
           class="px-3 py-2.5 rounded-lg text-xs font-semibold text-white/50 border border-white/10 hover:border-white/20 hover:bg-white/5 transition-all tracking-wider"
           aria-label="Toggle bahasa"
+          data-label-id="Toggle bahasa"
+          data-label-en="Toggle language"
         >
           EN
         </button>
