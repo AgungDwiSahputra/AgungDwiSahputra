@@ -1,5 +1,6 @@
 ---
 import SearchModal from './SearchModal.astro';
+import profileData from '../content/profile.json';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -47,15 +48,17 @@ const navItems = [
           EN
         </button>
 
-        <!-- CV button -->
-        <a
-          href={`${base}/cv/agung-cv.pdf`}
-          download
-          class="px-3.5 py-2 rounded-lg text-sm font-medium bg-blue-500/15 text-blue-300 border border-blue-500/25 hover:bg-blue-500/25 hover:border-blue-400/40 transition-all duration-200"
-          data-i18n="nav.downloadcv"
-        >
-          Unduh CV
-        </a>
+        <!-- CV button (tampil bila "cv" di profile.json berisi path file) -->
+        {profileData.cv && (
+          <a
+            href={`${base}${profileData.cv}`}
+            download
+            class="px-3.5 py-2 rounded-lg text-sm font-medium bg-blue-500/15 text-blue-300 border border-blue-500/25 hover:bg-blue-500/25 hover:border-blue-400/40 transition-all duration-200"
+            data-i18n="nav.downloadcv"
+          >
+            Unduh CV
+          </a>
+        )}
       </div>
 
       <!-- Mobile: right side controls -->
@@ -94,9 +97,11 @@ const navItems = [
         </a>
       ))}
       <div class="flex items-center gap-2 px-4 pt-3 pb-1 border-t border-white/8 mt-2">
-        <a href={`${base}/cv/agung-cv.pdf`} download class="flex-1 text-center py-2.5 text-sm font-medium rounded-lg bg-blue-500/15 text-blue-300 border border-blue-500/25" data-i18n="nav.downloadcv" role="menuitem">
-          Unduh CV
-        </a>
+        {profileData.cv && (
+          <a href={`${base}${profileData.cv}`} download class="flex-1 text-center py-2.5 text-sm font-medium rounded-lg bg-blue-500/15 text-blue-300 border border-blue-500/25" data-i18n="nav.downloadcv" role="menuitem">
+            Unduh CV
+          </a>
+        )}
         <button
           onclick="window.toggleLang?.()"
           class="px-3 py-2.5 rounded-lg text-xs font-semibold text-white/50 border border-white/10 hover:border-white/20 hover:bg-white/5 transition-all tracking-wider"

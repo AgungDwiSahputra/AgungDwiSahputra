@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import JsonLd from '../components/JsonLd.astro';
+import profileData from '../content/profile.json';
 
 interface Props {
   title: string;
@@ -17,7 +18,7 @@ interface Props {
 
 const {
   title,
-  description = "Full-Stack Web Developer berpengalaman 3+ tahun — spesialis Laravel, ASP.NET, TailwindCSS, dan ReactJS. Agung Dwi Sahputra",
+  description = `${profileData.headline} — 4+ tahun pengalaman di pemrograman web, spesialis Laravel, ASP.NET, TailwindCSS, dan ReactJS. ${profileData.name}`,
   ogImage = "/images/og-default.jpg",
   canonicalUrl,
   extraSchema = null,
@@ -34,8 +35,8 @@ const personSchema = {
   "name": "Agung Dwi Sahputra",
   "url": SITE_URL,
   "image": `${SITE_URL}/images/profile.jpg`,
-  "jobTitle": "Full-Stack Web Developer",
-  "description": "Experienced Web Developer with 3+ years of expertise in Laravel, TailwindCSS, and GIS systems.",
+  "jobTitle": profileData.headline,
+  "description": profileData.bio.en,
   "email": "agungdwisahputra@gmail.com",
   "address": {
     "@type": "PostalAddress",
@@ -47,6 +48,7 @@ const personSchema = {
     "https://github.com/AgungDwiSahputra"
   ],
   "knowsAbout": [
+    "Data Engineering", "Generative AI", "AWS", "Python", "PostgreSQL",
     "Laravel", "PHP", "TailwindCSS", "JavaScript", "TypeScript",
     "ASP.NET", "C#", "SQL Server", "MySQL", "GIS", "Leaflet.js",
     "Web Development", "UI/UX Design"
@@ -80,7 +82,7 @@ const websiteSchema = {
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content="Agung Dwi Sahputra" />
-    <meta name="keywords" content="web developer, laravel, tailwindcss, php, gis, jakarta, indonesia, full-stack, portfolio" />
+    <meta name="keywords" content="ai engineer, data engineer, web developer, aws, python, laravel, tailwindcss, php, gis, jakarta, indonesia, full-stack, portfolio" />
     <link rel="canonical" href={canonical} />
 
     <!-- Hreflang (bilingual site) -->
@@ -157,6 +159,8 @@ const websiteSchema = {
 
     <!-- ── i18n — Language Toggle ────────────────── -->
     <script>
+      import profileData from '../content/profile.json';
+
       const TRANSLATIONS: Record<string, Record<string, string>> = {
         'nav.about':           { id: 'Tentang',    en: 'About'      },
         'nav.skills':          { id: 'Keahlian',   en: 'Skills'     },
@@ -165,10 +169,10 @@ const websiteSchema = {
         'nav.downloadcv':      { id: 'Unduh CV',   en: 'Download CV'},
         'nav.search':          { id: 'Cari',       en: 'Search'     },
         'hero.greeting':       { id: 'Hai, saya',  en: "Hi, I'm"   },
-        'hero.role':           { id: 'Full-Stack Web Developer', en: 'Full-Stack Web Developer' },
+        'hero.role':           { id: profileData.headline, en: profileData.headline },
         'hero.bio':            {
-          id: 'Berpengalaman lebih dari 3 tahun dalam membangun aplikasi web yang responsif, skalabel, dan berorientasi SEO. Spesialis dalam ekosistem Laravel, ASP.NET, TailwindCSS, dan ReactJS untuk solusi digital yang efisien dan siap produksi.',
-          en: 'Over 3 years of experience building responsive, scalable, and SEO-oriented web applications. Specialist in Laravel, ASP.NET, TailwindCSS, and ReactJS for efficient, production-ready digital solutions.',
+          id: 'AI & Data Engineer yang berfokus membangun data pipeline yang skalabel, mengoptimalkan platform data, dan mengintegrasikan layanan cloud AWS dengan Generative AI. Didukung 4+ tahun pengalaman di pemrograman web dengan spesialisasi Laravel, ASP.NET, TailwindCSS, dan ReactJS.',
+          en: 'AI & Data Engineer focused on building scalable data pipelines, optimizing data platforms, and integrating AWS cloud services with Generative AI. Backed by 4+ years of experience in web programming, specializing in Laravel, ASP.NET, TailwindCSS, and ReactJS.',
         },
         'hero.cta_projects':   { id: 'Lihat Proyek',  en: 'View Projects' },
         'hero.cta_cv':         { id: 'Unduh CV',      en: 'Download CV'   },
@@ -178,7 +182,8 @@ const websiteSchema = {
         'hero.time_label':     { id: 'Tepat Waktu', en: 'On-time'     },
         'about.label':         { id: 'Tentang Saya',            en: 'About Me'             },
         'about.title':         { id: 'Perjalanan & Pengalaman', en: 'Journey & Experience' },
-        'about.subtitle':      { id: 'Dari desainer grafis hingga full-stack developer — evolusi karir yang terus berkembang.', en: 'From graphic designer to full-stack developer — a career that keeps evolving.' },
+        'about.subtitle':      { id: 'Dari desainer grafis, full-stack developer, hingga data & AI engineer — evolusi karir yang terus berkembang.', en: 'From graphic designer to full-stack developer to data & AI engineer — a career that keeps evolving.' },
+        'about.bio':           profileData.bio,
         'about.cert':          { id: 'Sertifikasi & Penghargaan', en: 'Certifications & Awards'  },
         'about.org':           { id: 'Pengalaman Organisasi',    en: 'Organizational Experience'},
         'about.edu':           { id: 'Pendidikan',               en: 'Education'               },

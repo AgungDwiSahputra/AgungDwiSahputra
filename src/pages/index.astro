@@ -5,11 +5,12 @@ import About from '../components/sections/About.astro';
 import Skills from '../components/sections/Skills.astro';
 import ProjectsPreview from '../components/sections/ProjectsPreview.astro';
 import Contact from '../components/sections/Contact.astro';
+import profileData from '../content/profile.json';
 ---
 
 <BaseLayout
-  title="Agung Dwi Sahputra — Full-Stack Web Developer"
-  description="Full-Stack Web Developer dengan 3+ tahun pengalaman di Laravel, TailwindCSS, dan GIS. Tersedia untuk proyek freelance dan peluang karir."
+  title={`${profileData.name} — ${profileData.headline}`}
+  description={`${profileData.headline} dengan 4+ tahun pengalaman di pemrograman web: Laravel, TailwindCSS, dan GIS. Tersedia untuk proyek freelance dan peluang karir.`}
 >
   <Hero />
   <About />
