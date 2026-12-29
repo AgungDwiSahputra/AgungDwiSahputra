@@ -5,7 +5,7 @@
       "role": "Data Engineer",
       "company": "KPN Plantations",
       "location": "South Jakarta",
-      "period": "Okt 2026 – Sekarang",
+      "period": { "id": "Okt 2026 – Sekarang", "en": "Oct 2026 – Present" },
       "startYear": 2026,
       "endYear": null,
       "current": true,
@@ -17,14 +17,23 @@
       "role": "Web Programmer",
       "company": "KPN Plantations",
       "location": "South Jakarta",
-      "period": "Jan 2026 – Okt 2026",
+      "period": { "id": "Jan 2026 – Okt 2026", "en": "Jan 2026 – Oct 2026" },
       "startYear": 2026,
       "endYear": 2026,
       "current": false,
       "highlights": [
-        "Mengembangkan aplikasi website berbasis GIS untuk pemantauan perkebunan kelapa sawit di berbagai wilayah operasional",
-        "Berkoordinasi aktif dengan pimpinan dalam perencanaan pengembangan website guna mendukung pengelolaan perkebunan yang efisien dan terukur",
-        "Membangun sistem pelaporan DJI Dock 3 dengan memanfaatkan data real-time dari API DJI Flighthub 2"
+        {
+          "id": "Mengembangkan aplikasi website berbasis GIS untuk pemantauan perkebunan kelapa sawit di berbagai wilayah operasional",
+          "en": "Developed GIS-based web applications for monitoring oil palm plantations across various operational areas"
+        },
+        {
+          "id": "Berkoordinasi aktif dengan pimpinan dalam perencanaan pengembangan website guna mendukung pengelolaan perkebunan yang efisien dan terukur",
+          "en": "Actively coordinated with leadership on website development planning to support efficient and measurable plantation management"
+        },
+        {
+          "id": "Membangun sistem pelaporan DJI Dock 3 dengan memanfaatkan data real-time dari API DJI Flighthub 2",
+          "en": "Built a DJI Dock 3 reporting system using real-time data from the DJI Flighthub 2 API"
+        }
       ],
       "tags": ["GIS", "Web Development", "API Integration", "DJI Flighthub"]
     },
@@ -33,16 +42,31 @@
       "role": "Web Developer",
       "company": "PT. Mega Harapan Mulia (Kelas.com)",
       "location": "Jakarta Barat",
-      "period": "Feb 2023 – Jan 2026",
+      "period": { "id": "Feb 2023 – Jan 2026", "en": "Feb 2023 – Jan 2026" },
       "startYear": 2023,
       "endYear": 2026,
       "current": false,
       "highlights": [
-        "Memangkas waktu siklus pengembangan fitur sebesar 25% melalui penerapan komponen kode yang dapat digunakan kembali (reusable components)",
-        "Mencapai uptime sistem sebesar 99,95% melalui pemantauan proaktif dan penyelesaian lebih dari 50 bug kritis per kuartal",
-        "Meningkatkan skor kecepatan halaman dari 54 menjadi 90/100 (Google Lighthouse, desktop) melalui optimasi aset digital",
-        "Memangkas waktu respons server sebesar 60% (dari 2,1 detik menjadi 0,8 detik) melalui optimasi kueri basis data",
-        "Membangun dan mengustomisasi produk digital sesuai kebutuhan bisnis, memastikan seluruh fitur berfungsi optimal dan memenuhi ekspektasi pengguna akhir"
+        {
+          "id": "Memangkas waktu siklus pengembangan fitur sebesar 25% melalui penerapan komponen kode yang dapat digunakan kembali (reusable components)",
+          "en": "Reduced feature development cycle time by 25% by implementing reusable code components"
+        },
+        {
+          "id": "Mencapai uptime sistem sebesar 99,95% melalui pemantauan proaktif dan penyelesaian lebih dari 50 bug kritis per kuartal",
+          "en": "Achieved 99.95% system uptime through proactive monitoring and resolution of 50+ critical bugs quarterly"
+        },
+        {
+          "id": "Meningkatkan skor kecepatan halaman dari 54 menjadi 90/100 (Google Lighthouse, desktop) melalui optimasi aset digital",
+          "en": "Improved page speed score from 54 to 90/100 (Google Lighthouse, desktop) through digital asset optimization"
+        },
+        {
+          "id": "Memangkas waktu respons server sebesar 60% (dari 2,1 detik menjadi 0,8 detik) melalui optimasi kueri basis data",
+          "en": "Reduced server response time by 60% (from 2.1s to 0.8s) via database query optimization"
+        },
+        {
+          "id": "Membangun dan mengustomisasi produk digital sesuai kebutuhan bisnis, memastikan seluruh fitur berfungsi optimal dan memenuhi ekspektasi pengguna akhir",
+          "en": "Built and customized digital products to meet business needs, ensuring all features work optimally and meet end-user expectations"
+        }
       ],
       "tags": ["Web Development", "Laravel", "Performance Optimization", "Bug Fixing"]
     },
@@ -51,16 +75,31 @@
       "role": "Web Developer (Freelance - Remote)",
       "company": "CV. De Kreatif Tri Dewata",
       "location": "Indonesia",
-      "period": "Jan 2022 – Sekarang",
+      "period": { "id": "Jan 2022 – Sekarang", "en": "Jan 2022 – Present" },
       "startYear": 2022,
       "endYear": null,
       "current": true,
       "highlights": [
-        "Memimpin tim beranggotakan 3–6 orang dalam penyelesaian proyek website secara remote",
-        "Mempertahankan tingkat kepuasan klien sebesar 98% di seluruh proyek yang ditangani melalui protokol quality assurance yang ketat",
-        "Meningkatkan tingkat konversi perangkat mobile sebesar 22% melalui desain ulang responsif yang berfokus pada perjalanan inti pengguna",
-        "Menyelesaikan 2+ proyek desain kompleks (anggaran $100–$500) dengan tingkat persetujuan klien 95% pada penyerahan pertama",
-        "Mencapai kepatuhan tenggat waktu 100% di seluruh proyek yang dikerjakan"
+        {
+          "id": "Memimpin tim beranggotakan 3–6 orang dalam penyelesaian proyek website secara remote",
+          "en": "Led a team of 3–6 people in completing website projects remotely"
+        },
+        {
+          "id": "Mempertahankan tingkat kepuasan klien sebesar 98% di seluruh proyek yang ditangani melalui protokol quality assurance yang ketat",
+          "en": "Maintained 98% client satisfaction rate across managed projects via rigorous quality assurance protocols"
+        },
+        {
+          "id": "Meningkatkan tingkat konversi perangkat mobile sebesar 22% melalui desain ulang responsif yang berfokus pada perjalanan inti pengguna",
+          "en": "Increased mobile conversion rate by 22% through responsive redesign focusing on core user journeys"
+        },
+        {
+          "id": "Menyelesaikan 2+ proyek desain kompleks (anggaran $100–$500) dengan tingkat persetujuan klien 95% pada penyerahan pertama",
+          "en": "Completed 2+ complex design projects ($100–$500 budget) with a 95% client approval rate on first delivery"
+        },
+        {
+          "id": "Mencapai kepatuhan tenggat waktu 100% di seluruh proyek yang dikerjakan",
+          "en": "Achieved 100% deadline compliance across all projects undertaken"
+        }
       ],
       "tags": ["Freelance", "Laravel", "TailwindCSS", "Team Lead"]
     },
@@ -69,16 +108,31 @@
       "role": "Founder",
       "company": "Systemrisa Store",
       "location": "Indonesia",
-      "period": "Jan 2020 – Jan 2022",
+      "period": { "id": "Jan 2020 – Jan 2022", "en": "Jan 2020 – Jan 2022" },
       "startYear": 2020,
       "endYear": 2022,
       "current": false,
       "highlights": [
-        "Membangun sistem website mandiri yang mengelola pemesanan, pembayaran, dan pembaruan konten secara otomatis dengan intervensi manual minimal",
-        "Menekan biaya operasional sebesar 50% melalui otomasi alur kerja dan optimasi konfigurasi hosting",
-        "Meningkatkan visibilitas SEO sebesar 65% melalui implementasi structured data, optimasi kecepatan halaman, dan pendekatan desain mobile-first",
-        "Meningkatkan performa halaman sebesar 55% (3,2 detik → 1,4 detik) menggunakan kompresi gambar, strategi caching, dan integrasi CDN",
-        "Meningkatkan skor responsivitas mobile dari 68 menjadi 89/100 (Google Mobile-Friendly Test)"
+        {
+          "id": "Membangun sistem website mandiri yang mengelola pemesanan, pembayaran, dan pembaruan konten secara otomatis dengan intervensi manual minimal",
+          "en": "Built an independent website system that automatically manages orders, payments, and content updates with minimal manual intervention"
+        },
+        {
+          "id": "Menekan biaya operasional sebesar 50% melalui otomasi alur kerja dan optimasi konfigurasi hosting",
+          "en": "Reduced operational costs by 50% through workflow automation and optimized hosting configurations"
+        },
+        {
+          "id": "Meningkatkan visibilitas SEO sebesar 65% melalui implementasi structured data, optimasi kecepatan halaman, dan pendekatan desain mobile-first",
+          "en": "Improved SEO visibility by 65% with structured data implementation, page speed optimization, and mobile-first design"
+        },
+        {
+          "id": "Meningkatkan performa halaman sebesar 55% (3,2 detik → 1,4 detik) menggunakan kompresi gambar, strategi caching, dan integrasi CDN",
+          "en": "Improved page performance by 55% (3.2s → 1.4s) using image compression, caching strategies, and CDN integration"
+        },
+        {
+          "id": "Meningkatkan skor responsivitas mobile dari 68 menjadi 89/100 (Google Mobile-Friendly Test)",
+          "en": "Improved mobile responsiveness score from 68 to 89/100 (Google Mobile-Friendly Test)"
+        }
       ],
       "tags": ["Laravel", "TailwindCSS", "SEO", "Full-Stack", "Entrepreneurship"]
     }
@@ -86,54 +140,99 @@
   "education": [
     {
       "id": "esa-unggul",
-      "degree": "Sarjana",
-      "field": "Sistem Informasi",
+      "degree": {
+        "id": "Sarjana",
+        "en": "Bachelor's Degree"
+      },
+      "field": {
+        "id": "Sistem Informasi",
+        "en": "Information Systems"
+      },
       "institution": "Universitas Esa Unggul",
-      "period": "Sep 2020 – Feb 2024",
+      "period": { "id": "Sep 2020 – Feb 2024", "en": "Sep 2020 – Feb 2024" },
       "startYear": 2020,
       "endYear": 2024
     },
     {
       "id": "smkn1-banyusari",
-      "degree": "Sekolah Menengah Kejuruan",
-      "field": "Rekayasa Perangkat Lunak",
+      "degree": {
+        "id": "Sekolah Menengah Kejuruan",
+        "en": "Vocational High School"
+      },
+      "field": {
+        "id": "Rekayasa Perangkat Lunak",
+        "en": "Software Engineering"
+      },
       "institution": "SMK Negeri 1 Banyusari",
-      "period": "Jun 2017 – Jun 2020",
+      "period": { "id": "Jun 2017 – Jun 2020", "en": "Jun 2017 – Jun 2020" },
       "startYear": 2017,
       "endYear": 2020
     }
   ],
   "certifications": [
-    "Kompetensi Teknis (2024): Sertifikat Kompetensi System Analyst — Badan Nasional Sertifikasi Profesi (BNSP)",
-    "Penghargaan Akademik (2024): Lulusan Terbaik Program Studi Sistem Informasi, IPK 3,95 — Universitas Esa Unggul",
-    "Penghargaan (2020): Ketua OSIS dalam Pengelolaan Organisasi Periode 2017/2018 — SMKN 1 Banyusari",
-    "Prestasi (2023): Sertifikat MSIB Pengembangan Website — Hacktiv8 Indonesia",
-    "Prestasi (2024): Sertifikat MSIB Pengembangan Website — PT. Mega Harapan Mulia (Kelas.com)"
+    {
+      "id": "Kompetensi Teknis (2024): Sertifikat Kompetensi System Analyst — Badan Nasional Sertifikasi Profesi (BNSP)",
+      "en": "Technical Competency (2024): System Analyst Competency Certificate — Badan Nasional Sertifikasi Profesi (BNSP)"
+    },
+    {
+      "id": "Penghargaan Akademik (2024): Lulusan Terbaik Program Studi Sistem Informasi, IPK 3,95 — Universitas Esa Unggul",
+      "en": "Academic Award (2024): Best Graduate of the Information Systems Study Program, GPA 3.95 — Universitas Esa Unggul"
+    },
+    {
+      "id": "Penghargaan (2020): Ketua OSIS dalam Pengelolaan Organisasi Periode 2017/2018 — SMKN 1 Banyusari",
+      "en": "Award (2020): Student Council (OSIS) President for Organizational Management, 2017/2018 Term — SMKN 1 Banyusari"
+    },
+    {
+      "id": "Prestasi (2023): Sertifikat MSIB Pengembangan Website — Hacktiv8 Indonesia",
+      "en": "Achievement (2023): MSIB Website Development Certificate — Hacktiv8 Indonesia"
+    },
+    {
+      "id": "Prestasi (2024): Sertifikat MSIB Pengembangan Website — PT. Mega Harapan Mulia (Kelas.com)",
+      "en": "Achievement (2024): MSIB Website Development Certificate — PT. Mega Harapan Mulia (Kelas.com)"
+    }
   ],
   "organizational": [
     {
       "id": "neighborhood-youth",
-      "role": "Kepala Divisi Komunikasi dan Informasi",
+      "role": {
+        "id": "Kepala Divisi Komunikasi dan Informasi",
+        "en": "Head of the Communication and Information Division"
+      },
       "organization": "Karang Taruna",
       "location": "Karawang, Indonesia",
-      "period": "Jun 2020 – Jun 2023",
-      "description": "Memimpin divisi komunikasi dan informasi, bertanggung jawab atas produksi dokumentasi kegiatan serta publikasi ke media untuk memperluas jangkauan informasi organisasi."
+      "period": { "id": "Jun 2020 – Jun 2023", "en": "Jun 2020 – Jun 2023" },
+      "description": {
+        "id": "Memimpin divisi komunikasi dan informasi, bertanggung jawab atas produksi dokumentasi kegiatan serta publikasi ke media untuk memperluas jangkauan informasi organisasi.",
+        "en": "Led the communication and information division, responsible for producing activity documentation and media publications to broaden the reach of the organization's information."
+      }
     },
     {
       "id": "student-assoc-ueu",
-      "role": "Kepala/Koordinator Divisi PSDM",
+      "role": {
+        "id": "Kepala/Koordinator Divisi PSDM",
+        "en": "Head/Coordinator of the PSDM Division"
+      },
       "organization": "Himpunan Mahasiswa Jurusan — Universitas Esa Unggul",
       "location": "Jakarta",
-      "period": "Nov 2021 – Nov 2022",
-      "description": "Memimpin Divisi Pengembangan Sumber Daya Mahasiswa (PSDM), menyelaraskan visi dan misi divisi dengan program kerja serta arahan ketua himpunan."
+      "period": { "id": "Nov 2021 – Nov 2022", "en": "Nov 2021 – Nov 2022" },
+      "description": {
+        "id": "Memimpin Divisi Pengembangan Sumber Daya Mahasiswa (PSDM), menyelaraskan visi dan misi divisi dengan program kerja serta arahan ketua himpunan.",
+        "en": "Led the Student Resource Development (PSDM) Division, aligning the division's vision and mission with the work program and the direction of the association's chair."
+      }
     },
     {
       "id": "osis-smkn1",
-      "role": "Ketua OSIS",
+      "role": {
+        "id": "Ketua OSIS",
+        "en": "Student Council (OSIS) President"
+      },
       "organization": "OSIS — SMK Negeri 1 Banyusari",
       "location": "Karawang",
-      "period": "Sep 2017 – Sep 2018",
-      "description": "Memimpin organisasi siswa dengan mengutamakan kedisiplinan, kerapian, kebersihan, keaktifan, dan ketaqwaan — membangun budaya organisasi yang berintegritas dan berprestasi."
+      "period": { "id": "Sep 2017 – Sep 2018", "en": "Sep 2017 – Sep 2018" },
+      "description": {
+        "id": "Memimpin organisasi siswa dengan mengutamakan kedisiplinan, kerapian, kebersihan, keaktifan, dan ketaqwaan — membangun budaya organisasi yang berintegritas dan berprestasi.",
+        "en": "Led the student organization with an emphasis on discipline, neatness, cleanliness, active participation, and piety — building an organizational culture of integrity and achievement."
+      }
     }
   ]
 }

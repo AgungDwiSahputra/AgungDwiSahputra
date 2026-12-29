@@ -8,7 +8,11 @@
   class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-white/50 hover:text-white text-sm
          bg-white/0 hover:bg-white/5 border border-transparent hover:border-white/10 transition-all duration-200"
   aria-label="Cari konten (Ctrl+K)"
+  data-label-id="Cari konten (Ctrl+K)"
+  data-label-en="Search content (Ctrl+K)"
   title="Cari (Ctrl+K)"
+  data-title-id="Cari (Ctrl+K)"
+  data-title-en="Search (Ctrl+K)"
 >
   <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0"/>
@@ -22,6 +26,8 @@
   id="search-modal"
   role="dialog"
   aria-label="Pencarian situs"
+  data-label-id="Pencarian situs"
+  data-label-en="Site search"
   aria-modal="true"
   class="hidden fixed inset-0 z-[200] flex items-start justify-center pt-16 sm:pt-24 px-4"
   data-pagefind-ignore
@@ -42,18 +48,22 @@
           id="search-input"
           type="search"
           placeholder="Cari proyek, keahlian, pengalaman..."
+          data-ph-id="Cari proyek, keahlian, pengalaman..."
+          data-ph-en="Search projects, skills, experience..."
           class="flex-1 bg-transparent text-white placeholder-white/30 text-sm outline-none"
           autocomplete="off"
           spellcheck="false"
           aria-label="Input pencarian"
+          data-label-id="Input pencarian"
+          data-label-en="Search input"
         />
-        <button id="search-close" class="text-white/30 hover:text-white/70 transition-colors" aria-label="Tutup pencarian">
+        <button id="search-close" class="text-white/30 hover:text-white/70 transition-colors" aria-label="Tutup pencarian" data-label-id="Tutup pencarian" data-label-en="Close search">
           <kbd class="text-xs px-1.5 py-0.5 rounded border border-white/15 text-white/30">Esc</kbd>
         </button>
       </div>
 
       <!-- Results -->
-      <div id="search-results" class="max-h-80 overflow-y-auto divide-y divide-white/5" role="listbox" aria-label="Hasil pencarian">
+      <div id="search-results" class="max-h-80 overflow-y-auto divide-y divide-white/5" role="listbox" aria-label="Hasil pencarian" data-label-id="Hasil pencarian" data-label-en="Search results">
         <!-- Populated by JS -->
       </div>
 
@@ -61,15 +71,15 @@
       <div class="px-4 py-2.5 border-t border-white/8 flex items-center gap-4 text-white/25 text-xs">
         <span class="flex items-center gap-1">
           <kbd class="px-1 py-0.5 rounded border border-white/15 font-mono text-[10px]">↑↓</kbd>
-          navigasi
+          <span data-i18n="search.navigate">navigasi</span>
         </span>
         <span class="flex items-center gap-1">
           <kbd class="px-1 py-0.5 rounded border border-white/15 font-mono text-[10px]">↵</kbd>
-          buka
+          <span data-i18n="search.open">buka</span>
         </span>
         <span class="flex items-center gap-1">
           <kbd class="px-1 py-0.5 rounded border border-white/15 font-mono text-[10px]">Esc</kbd>
-          tutup
+          <span data-i18n="search.close">tutup</span>
         </span>
         <span class="ml-auto">Powered by Pagefind</span>
       </div>
@@ -153,10 +163,42 @@
       <p class="text-xs text-white/20 mt-2">Pagefind mengindeks semua halaman saat proses build.</p>
     </div>`;
 
-  const LOAD_ERROR = `
+  const TEXT = {
+    id: {
+      errorTitle: 'Pencarian gagal dimuat',
+      errorHint: 'Periksa koneksi internet Anda, lalu ketik ulang kata kuncinya.',
+      noResults: 'Tidak ada hasil untuk',
+      untitled: 'Halaman',
+    },
+    en: {
+      errorTitle: 'Search failed to load',
+      errorHint: 'Check your internet connection, then retype your keyword.',
+      noResults: 'No results for',
+      untitled: 'Page',
+    },
+  };
+
+  // Indeks Pagefind dibuat dari HTML berbahasa Indonesia. Isi proyek memang tetap Indonesia,
+  // tetapi judul dan cuplikan dua halaman ini perlu padanan Inggris.
+  const HOME_URL = import.meta.env.BASE_URL.replace(/\/$/, '') + '/';
+  const ENGLISH_PAGES: Record<string, { title: string; excerpt: string }> = {
+    [HOME_URL]: {
+      title: "Hi, I'm Agung Dwi Sahputra",
+      excerpt: 'Homepage: profile, work experience, skills, featured projects, and contact.',
+    },
+    [`${HOME_URL}projects/`]: {
+      title: 'All Projects',
+      excerpt: 'Catalog of all projects, with category filters.',
+    },
+  };
+
+  const isEnglish = () => document.documentElement.lang === 'en';
+  const text = () => TEXT[isEnglish() ? 'en' : 'id'];
+
+  const loadError = () => `
     <div class="px-5 py-8 text-center text-white/30 text-sm" role="alert">
-      <p class="mb-1.5 text-white/40 font-medium">Pencarian gagal dimuat</p>
-      <p>Periksa koneksi internet Anda, lalu ketik ulang kata kuncinya.</p>
+      <p class="mb-1.5 text-white/40 font-medium">${text().errorTitle}</p>
+      <p>${text().errorHint}</p>
     </div>`;
 
   function loadPagefind(): Promise<any> {
@@ -217,14 +259,16 @@
       if (!hits) resetPagefind();
     }
     activeIndex = -1;
-    if (!hits) { results.innerHTML = LOAD_ERROR; return; }
+    if (!hits) { results.innerHTML = loadError(); return; }
 
     if (hits.length === 0) {
-      results.innerHTML = `<div class="px-5 py-8 text-center text-white/30 text-sm">Tidak ada hasil untuk "<strong class="text-white/50">${escHtml(query)}</strong>"</div>`;
+      results.innerHTML = `<div class="px-5 py-8 text-center text-white/30 text-sm">${text().noResults} "<strong class="text-white/50">${escHtml(query)}</strong>"</div>`;
       return;
     }
 
-    results.innerHTML = hits.map((hit: any, i: number) => `
+    results.innerHTML = hits.map((hit: any, i: number) => {
+      const english = isEnglish() ? ENGLISH_PAGES[hit.url] : undefined;
+      return `
       <a
         href="${hit.url}"
         role="option"
@@ -232,10 +276,11 @@
         class="result-item flex flex-col px-5 py-4 hover:bg-white/5 transition-colors cursor-pointer"
         aria-selected="false"
       >
-        <span class="text-white/80 text-sm font-medium truncate">${hit.meta?.title ?? 'Halaman'}</span>
-        <span class="text-white/40 text-xs leading-relaxed mt-0.5 line-clamp-2">${hit.excerpt ?? ''}</span>
+        <span class="text-white/80 text-sm font-medium truncate">${english?.title ?? hit.meta?.title ?? text().untitled}</span>
+        <span class="text-white/40 text-xs leading-relaxed mt-0.5 line-clamp-2">${english?.excerpt ?? hit.excerpt ?? ''}</span>
       </a>
-    `).join('');
+    `;
+    }).join('');
 
     // Link click closes modal
     results.querySelectorAll('.result-item').forEach(el => {

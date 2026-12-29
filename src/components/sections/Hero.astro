@@ -23,10 +23,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
           <span data-i18n="hero.available">Terbuka untuk peluang karir</span>
         </div>
 
+        <!-- pb/-mb: gradien ikut mengisi ekor huruf g tanpa menggeser tata letak -->
         <h1 class="font-bold leading-tight mb-4">
           <span class="block text-white/50 text-xl font-normal mb-1" data-i18n="hero.greeting">Hai, saya</span>
-          <span class="block text-5xl lg:text-6xl gradient-text">Agung Dwi</span>
-          <span class="block text-5xl lg:text-6xl gradient-text">Sahputra</span>
+          <span class="block text-5xl lg:text-6xl pb-[0.15em] -mb-[0.15em] gradient-text">Agung Dwi</span>
+          <span class="block text-5xl lg:text-6xl pb-[0.15em] -mb-[0.15em] gradient-text">Sahputra</span>
         </h1>
 
         <p class="text-xl text-blue-300 font-semibold mb-4" data-i18n="hero.role">
@@ -38,7 +39,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         </p>
 
         <!-- Stats -->
-        <div class="flex items-center gap-6 mb-10" aria-label="Statistik karir">
+        <div class="flex items-center gap-6 mb-10" aria-label="Statistik karir" data-label-id="Statistik karir" data-label-en="Career statistics">
           <div class="text-center">
             <p class="text-2xl font-bold gradient-text">4+</p>
             <p class="text-white/40 text-xs mt-0.5" data-i18n="hero.years_label">Tahun Exp.</p>
@@ -114,6 +115,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
               <img
                 src={`${base}/images/profile.jpg`}
                 alt="Foto profil Agung Dwi Sahputra"
+                data-alt-id="Foto profil Agung Dwi Sahputra"
+                data-alt-en="Profile photo of Agung Dwi Sahputra"
                 width="320"
                 height="320"
                 class="w-72 h-72 lg:w-80 lg:h-80 rounded-full object-cover object-top"

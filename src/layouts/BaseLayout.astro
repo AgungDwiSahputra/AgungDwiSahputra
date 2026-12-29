@@ -7,6 +7,8 @@ import profileData from '../content/profile.json';
 
 interface Props {
   title: string;
+  /** Judul tab dalam mode Inggris; tidak perlu diisi bila sama */
+  titleEn?: string;
   description?: string;
   ogImage?: string;
   canonicalUrl?: string;
@@ -18,6 +20,7 @@ interface Props {
 
 const {
   title,
+  titleEn = title,
   description = `${profileData.headline} — 4+ tahun pengalaman di pemrograman web, spesialis Laravel, ASP.NET, TailwindCSS, dan ReactJS. ${profileData.name}`,
   ogImage = "/images/profile.jpg",
   canonicalUrl,
@@ -79,7 +82,7 @@ const websiteSchema = {
     <meta name="generator" content={Astro.generator} />
 
     <!-- Primary meta -->
-    <title>{title}</title>
+    <title data-text-id={title} data-text-en={titleEn}>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content="Agung Dwi Sahputra" />
     <meta name="keywords" content="ai engineer, data engineer, web developer, aws, python, laravel, tailwindcss, php, gis, jakarta, indonesia, full-stack, portfolio" />
@@ -128,6 +131,7 @@ const websiteSchema = {
     <a
       href="#main-content"
       class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[300] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-blue-500 focus:text-white focus:text-sm focus:font-medium focus:shadow-lg"
+      data-i18n="a11y.skip"
     >
       Langsung ke konten utama
     </a>
@@ -187,7 +191,7 @@ const websiteSchema = {
         'hero.cta_cv':         { id: 'Unduh CV',      en: 'Download CV'   },
         'hero.available':      { id: 'Terbuka untuk peluang karir', en: 'Open to opportunities' },
         'hero.years_label':    { id: 'Tahun Exp.',  en: 'Years Exp.'  },
-        'hero.sat_label':      { id: 'Client Puas', en: 'Clients Sat.'},
+        'hero.sat_label':      { id: 'Client Puas', en: 'Client Satisfaction' },
         'hero.time_label':     { id: 'Tepat Waktu', en: 'On-time'     },
         'about.label':         { id: 'Tentang Saya',            en: 'About Me'             },
         'about.title':         { id: 'Perjalanan & Pengalaman', en: 'Journey & Experience' },
@@ -209,25 +213,57 @@ const websiteSchema = {
         'contact.label':       { id: 'Kontak',             en: 'Contact'           },
         'contact.title':       { id: 'Mari Berkolaborasi', en: "Let's Collaborate"  },
         'contact.subtitle':    { id: 'Punya proyek menarik atau tawaran kerja? Saya siap mendengar dari Anda.', en: 'Have an exciting project or job offer? I\'d love to hear from you.' },
+        'contact.response':    { id: 'Biasanya membalas dalam 1–2 hari kerja', en: 'Usually replies within 1–2 business days' },
+        'contact.hours':       { id: 'Senin–Jumat, 09.00–18.00 WIB', en: 'Monday–Friday, 09:00–18:00 WIB' },
         'contact.name':        { id: 'Nama Lengkap',       en: 'Full Name'         },
         'contact.email':       { id: 'Email',              en: 'Email'             },
         'contact.message':     { id: 'Pesan',              en: 'Message'           },
-        'contact.send':        { id: 'Kirim Pesan',        en: 'Send Message'      },
+        'contact.success_title': { id: 'Pesan Terkirim! 🎉', en: 'Message Sent! 🎉' },
         'contact.success':     { id: 'Pesan terkirim! Saya akan membalas dalam 1–2 hari kerja.', en: 'Message sent! I\'ll reply within 1–2 business days.' },
         'contact.error':       { id: 'Gagal mengirim. Coba lagi atau hubungi via email langsung.', en: 'Failed to send. Please try again or contact me directly via email.' },
+        'contact.again':       { id: 'Kirim pesan lain',   en: 'Send another message' },
+        'common.back_home':    { id: 'Kembali ke Beranda', en: 'Back to Home'      },
+        'card.detail':         { id: 'Lihat Detail →',     en: 'View Details →'    },
+        'catalog.title':       { id: 'Semua Proyek',       en: 'All Projects'      },
+        'catalog.all':         { id: 'Semua',              en: 'All'               },
+        'catalog.empty':       { id: 'Tidak ada proyek untuk kategori ini.', en: 'No projects in this category.' },
+        'detail.outcomes':     { id: 'Hasil Utama',        en: 'Key Results'       },
+        'detail.info':         { id: 'Informasi Proyek',   en: 'Project Information' },
+        'detail.category':     { id: 'Kategori',           en: 'Category'          },
+        'detail.year':         { id: 'Tahun',              en: 'Year'              },
+        'detail.others':       { id: 'Proyek Lainnya',     en: 'Other Projects'    },
+        'search.navigate':     { id: 'navigasi',           en: 'navigate'          },
+        'search.open':         { id: 'buka',               en: 'open'              },
+        'search.close':        { id: 'tutup',              en: 'close'             },
+        'notfound.title':      { id: 'Halaman Tidak Ditemukan', en: 'Page Not Found' },
+        'notfound.text':       {
+          id: 'Sepertinya halaman yang Anda cari sudah dipindah, dihapus, atau mungkin URL-nya salah ketik. Jangan khawatir — kembali ke beranda dan jelajahi dari sana.',
+          en: 'It looks like the page you are looking for has been moved, deleted, or the URL may be mistyped. Don\'t worry — go back to the homepage and explore from there.',
+        },
+        'a11y.skip':           { id: 'Langsung ke konten utama', en: 'Skip to main content' },
       };
 
+      // Teks dari data ditulis berpasangan di elemennya: data-text-id dan data-text-en.
+      // Atribut memakai pola yang sama, misalnya data-label-id dan data-label-en untuk aria-label.
+      const ATTRIBUTES = { ph: 'placeholder', label: 'aria-label', title: 'title', alt: 'alt' };
+
       type Lang = 'id' | 'en';
-      let currentLang: Lang = (localStorage.getItem('portfolio-lang') as Lang) ?? 'id';
+      const LANG_KEY = 'portfolio-lang';
+      const savedLang = () => (localStorage.getItem(LANG_KEY) as Lang) ?? 'id';
+      let currentLang: Lang = savedLang();
 
       function applyLang(lang: Lang) {
         document.querySelectorAll<HTMLElement>('[data-i18n]').forEach(el => {
           const key = el.getAttribute('data-i18n') ?? '';
           if (TRANSLATIONS[key]) el.textContent = TRANSLATIONS[key][lang];
         });
-        document.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[data-ph-id]').forEach(el => {
-          const ph = el.getAttribute(`data-ph-${lang}`);
-          if (ph) el.placeholder = ph;
+        document.querySelectorAll<HTMLElement>('[data-text-id]').forEach(el => {
+          el.textContent = el.getAttribute(`data-text-${lang}`);
+        });
+        Object.entries(ATTRIBUTES).forEach(([key, attribute]) => {
+          document.querySelectorAll<HTMLElement>(`[data-${key}-id]`).forEach(el => {
+            el.setAttribute(attribute, el.getAttribute(`data-${key}-${lang}`) ?? '');
+          });
         });
         document.documentElement.lang = lang;
         const btn = document.getElementById('lang-toggle');
@@ -237,11 +273,22 @@ const websiteSchema = {
           b.textContent = lang === 'id' ? 'EN' : 'ID';
         });
         currentLang = lang;
-        localStorage.setItem('portfolio-lang', lang);
       }
 
       applyLang(currentLang);
-      (window as any).toggleLang = () => applyLang(currentLang === 'id' ? 'en' : 'id');
+      (window as any).toggleLang = () => {
+        applyLang(currentLang === 'id' ? 'en' : 'id');
+        localStorage.setItem(LANG_KEY, currentLang);
+      };
+
+      // Halaman yang sudah terbuka mengikuti pilihan dari tab lain, juga saat dipulihkan tombol Kembali.
+      // Di sini pilihan hanya dibaca: bila ditulis ulang, dua tab bisa saling menimpa.
+      window.addEventListener('storage', (e) => {
+        if (e.key === LANG_KEY) applyLang(savedLang());
+      });
+      window.addEventListener('pageshow', (e) => {
+        if (e.persisted) applyLang(savedLang());
+      });
     </script>
   </body>
 </html>
