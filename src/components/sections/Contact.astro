@@ -60,9 +60,9 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
         <div class="mt-8 glass rounded-xl p-4 border-green-500/15 border">
           <div class="flex items-center gap-2 mb-1">
             <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
-            <span class="text-green-400 text-xs font-medium">Biasanya membalas dalam 24 jam</span>
+            <span class="text-green-400 text-xs font-medium" data-i18n="contact.response">Biasanya membalas dalam 24 jam</span>
           </div>
-          <p class="text-white/35 text-xs">Senin–Jumat, 09.00–18.00 WIB</p>
+          <p class="text-white/35 text-xs" data-i18n="contact.hours">Senin–Jumat, 09.00–18.00 WIB</p>
         </div>
       </div>
 
@@ -77,17 +77,17 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
               </svg>
             </div>
-            <p class="text-white font-semibold mb-2">Pesan Terkirim! 🎉</p>
+            <p class="text-white font-semibold mb-2" data-i18n="contact.success_title">Pesan Terkirim! 🎉</p>
             <p class="text-white/50 text-sm" data-i18n="contact.success">
               Pesan terkirim! Saya akan membalas dalam 1–2 hari kerja.
             </p>
-            <button id="form-reset" class="mt-6 text-sm text-blue-400 hover:text-blue-300 transition-colors">
+            <button id="form-reset" class="mt-6 text-sm text-blue-400 hover:text-blue-300 transition-colors" data-i18n="contact.again">
               Kirim pesan lain
             </button>
           </div>
 
           <!-- Form -->
-          <form id="contact-form" novalidate aria-label="Form kontak">
+          <form id="contact-form" novalidate aria-label="Form kontak" data-label-id="Form kontak" data-label-en="Contact form">
             <!-- Honeypot (anti-spam, hidden from users) -->
             <div class="absolute left-[-9999px]" aria-hidden="true">
               <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
@@ -96,8 +96,8 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
               <!-- Name -->
               <div>
-                <label for="contact-name" class="block text-white/60 text-xs font-medium mb-1.5" data-i18n="contact.name">
-                  Nama Lengkap <span class="text-red-400">*</span>
+                <label for="contact-name" class="block text-white/60 text-xs font-medium mb-1.5">
+                  <span data-i18n="contact.name">Nama Lengkap</span> <span class="text-red-400">*</span>
                 </label>
                 <input
                   type="text"
@@ -111,13 +111,19 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
                   data-ph-en="Enter your name"
                   autocomplete="name"
                 />
-                <p class="field-error hidden text-red-400 text-xs mt-1" id="name-error" role="alert"></p>
+                <p
+                  class="field-error hidden text-red-400 text-xs mt-1"
+                  id="name-error"
+                  role="alert"
+                  data-text-id="Nama wajib diisi (min. 2 karakter)"
+                  data-text-en="Name is required (min. 2 characters)"
+                ></p>
               </div>
 
               <!-- Email -->
               <div>
-                <label for="contact-email" class="block text-white/60 text-xs font-medium mb-1.5" data-i18n="contact.email">
-                  Email <span class="text-red-400">*</span>
+                <label for="contact-email" class="block text-white/60 text-xs font-medium mb-1.5">
+                  <span data-i18n="contact.email">Email</span> <span class="text-red-400">*</span>
                 </label>
                 <input
                   type="email"
@@ -126,16 +132,24 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
                   required
                   class="form-input w-full"
                   placeholder="nama@domain.com"
+                  data-ph-id="nama@domain.com"
+                  data-ph-en="name@domain.com"
                   autocomplete="email"
                 />
-                <p class="field-error hidden text-red-400 text-xs mt-1" id="email-error" role="alert"></p>
+                <p
+                  class="field-error hidden text-red-400 text-xs mt-1"
+                  id="email-error"
+                  role="alert"
+                  data-text-id="Masukkan alamat email yang valid"
+                  data-text-en="Please enter a valid email address"
+                ></p>
               </div>
             </div>
 
             <!-- Message -->
             <div class="mb-5">
-              <label for="contact-message" class="block text-white/60 text-xs font-medium mb-1.5" data-i18n="contact.message">
-                Pesan <span class="text-red-400">*</span>
+              <label for="contact-message" class="block text-white/60 text-xs font-medium mb-1.5">
+                <span data-i18n="contact.message">Pesan</span> <span class="text-red-400">*</span>
               </label>
               <textarea
                 id="contact-message"
@@ -148,7 +162,13 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
                 data-ph-id="Tuliskan pesan atau pertanyaan Anda..."
                 data-ph-en="Write your message or question here..."
               ></textarea>
-              <p class="field-error hidden text-red-400 text-xs mt-1" id="message-error" role="alert"></p>
+              <p
+                class="field-error hidden text-red-400 text-xs mt-1"
+                id="message-error"
+                role="alert"
+                data-text-id="Pesan minimal 10 karakter"
+                data-text-en="Message must be at least 10 characters"
+              ></p>
             </div>
 
             <!-- Error banner -->
@@ -169,7 +189,7 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
                 <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
                 <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
               </svg>
-              <span id="btn-label" data-i18n="contact.send">Kirim Pesan</span>
+              <span id="btn-label" data-text-id="Kirim Pesan" data-text-en="Send Message">Kirim Pesan</span>
             </button>
           </form>
         </div>
@@ -212,15 +232,30 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
   const btnIconLoad = document.getElementById('btn-icon-loading');
   const resetBtn    = document.getElementById('form-reset');
 
+  // ── Language ─────────────────────────────────────
+  // Kedua bahasa disimpan di elemennya agar teks yang sedang tampil ikut berganti (lihat BaseLayout)
+  const textOf = (el) => (document.documentElement.lang === 'en' ? el.dataset.textEn : el.dataset.textId);
+
+  function setButtonText(id, en) {
+    btnLabel.dataset.textId = id;
+    btnLabel.dataset.textEn = en;
+    btnLabel.textContent = textOf(btnLabel);
+  }
+
   // ── Validation ───────────────────────────────────
-  function validateField(id, errorId, message) {
+  /** Aturan bawaan browser menerima isian spasi, jadi panjangnya dihitung setelah spasi tepi dibuang */
+  function isValid(el) {
+    return el.validity.valid && el.value.trim().length >= Math.max(el.minLength, 1);
+  }
+
+  function validateField(id, errorId) {
     const el = document.getElementById(id);
     const errEl = document.getElementById(errorId);
     if (!el || !errEl) return true;
-    const valid = el.validity.valid;
+    const valid = isValid(el);
     el.classList.toggle('error', !valid);
     errEl.classList.toggle('hidden', valid);
-    errEl.textContent = valid ? '' : message;
+    errEl.textContent = valid ? '' : textOf(errEl);
     return valid;
   }
 
@@ -228,24 +263,15 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
 
-    const lang = document.documentElement.lang ?? 'id';
-    const labels = {
-      nameReq:    lang === 'en' ? 'Name is required (min. 2 characters)' : 'Nama wajib diisi (min. 2 karakter)',
-      emailReq:   lang === 'en' ? 'Please enter a valid email address'    : 'Masukkan alamat email yang valid',
-      msgReq:     lang === 'en' ? 'Message must be at least 10 characters': 'Pesan minimal 10 karakter',
-      sending:    lang === 'en' ? 'Sending...'  : 'Mengirim...',
-      send:       lang === 'en' ? 'Send Message': 'Kirim Pesan',
-    };
-
-    const v1 = validateField('contact-name',    'name-error',    labels.nameReq);
-    const v2 = validateField('contact-email',   'email-error',   labels.emailReq);
-    const v3 = validateField('contact-message', 'message-error', labels.msgReq);
+    const v1 = validateField('contact-name',    'name-error');
+    const v2 = validateField('contact-email',   'email-error');
+    const v3 = validateField('contact-message', 'message-error');
 
     if (!v1 || !v2 || !v3) return;
 
     // Set loading state
     submitBtn.disabled = true;
-    btnLabel.textContent = labels.sending;
+    setButtonText('Mengirim...', 'Sending...');
     btnIconSend.classList.add('hidden');
     btnIconLoad.classList.remove('hidden');
     errorBanner.classList.add('hidden');
@@ -268,7 +294,7 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
       errorBanner?.classList.remove('hidden');
     } finally {
       submitBtn.disabled = false;
-      btnLabel.textContent = labels.send;
+      setButtonText('Kirim Pesan', 'Send Message');
       btnIconSend.classList.remove('hidden');
       btnIconLoad.classList.add('hidden');
     }
@@ -288,7 +314,7 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
   ['contact-name','contact-email','contact-message'].forEach(id => {
     document.getElementById(id)?.addEventListener('input', () => {
       const el = document.getElementById(id);
-      if (el?.validity.valid) {
+      if (el && isValid(el)) {
         el.classList.remove('error');
         document.getElementById(`${id.replace('contact-','')}-error`)?.classList.add('hidden');
       }
