@@ -53,15 +53,17 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         <div class="text-5xl font-black text-white/8 select-none">{title.charAt(0)}</div>
       </div>
     )}
-    <!-- Category badge -->
-    <span class={`absolute top-3 right-3 text-xs px-2.5 py-1 rounded-full font-medium border ${badgeClass}`}>
-      {category}
-    </span>
-    {featured && (
-      <span class="absolute top-3 left-3 text-xs px-2.5 py-1 rounded-full font-medium bg-yellow-500/15 text-yellow-300 border border-yellow-500/25">
-        Featured
+    <!-- Badges: kategori turun ke baris kedua bila tidak muat sebaris -->
+    <div class="absolute top-3 inset-x-3 flex flex-wrap items-start gap-1.5">
+      {featured && (
+        <span class="text-xs px-2.5 py-1 rounded-full font-medium bg-yellow-500/15 text-yellow-300 border border-yellow-500/25">
+          Featured
+        </span>
+      )}
+      <span class={`ml-auto text-xs px-2.5 py-1 rounded-full font-medium border ${badgeClass}`}>
+        {category}
       </span>
-    )}
+    </div>
   </div>
 
   <!-- Content -->
@@ -71,9 +73,12 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <span class="text-white/25 text-xs shrink-0">{year}</span>
     </div>
 
-    <p class="text-white/50 text-sm leading-relaxed mb-4 flex-1 line-clamp-3">
-      {description}
-    </p>
+    <!-- flex-1 di pembungkus: line-clamp bocor bila paragrafnya ikut diregangkan -->
+    <div class="mb-4 flex-1">
+      <p class="text-white/50 text-sm leading-relaxed line-clamp-3">
+        {description}
+      </p>
+    </div>
 
     <!-- Tags -->
     <div class="flex flex-wrap gap-1.5 mb-4">
