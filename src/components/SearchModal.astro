@@ -89,20 +89,25 @@
   // Navbar menyembunyikan wadah ini di mobile dan backdrop-filter-nya mengurung posisi fixed
   document.body.appendChild(modal);
 
-  let pagefind: any = null;
+  let instance: Promise<any> | null = null;
+  let importAttempt = 0;
+  let searchId = 0;
   let activeIndex = -1;
 
   // ── Open / Close ────────────────────────────────
   function openModal() {
     modal.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
-    setTimeout(() => input.focus(), 50);
-    loadPagefind();
+    input.focus();
+    if (import.meta.env.DEV) results.innerHTML = DEV_HINT;
+    else loadPagefind().catch(() => {}); // Kegagalan ditangani saat pengunjung mencari
   }
 
   function closeModal() {
     modal.classList.add('hidden');
     document.body.style.overflow = '';
+    clearTimeout(debounceTimer);
+    searchId++;
     input.value = '';
     results.innerHTML = '';
     activeIndex = -1;
@@ -148,21 +153,34 @@
       <p class="text-xs text-white/20 mt-2">Pagefind mengindeks semua halaman saat proses build.</p>
     </div>`;
 
-  async function loadPagefind() {
-    if (pagefind) return;
-    try {
-      const pagefindUrl = import.meta.env.BASE_URL.replace(/\/$/, '') + '/pagefind/pagefind.js';
-      const pf = await import(/* @vite-ignore */ pagefindUrl);
-      // Stub diinjeksi oleh vite plugin di dev mode — tandai dengan __isDev
-      if ((pf as any).__isDev) {
-        results.innerHTML = DEV_HINT;
-        return;
-      }
-      await pf.init();
-      pagefind = pf;
-    } catch {
-      results.innerHTML = DEV_HINT;
-    }
+  const LOAD_ERROR = `
+    <div class="px-5 py-8 text-center text-white/30 text-sm" role="alert">
+      <p class="mb-1.5 text-white/40 font-medium">Pencarian gagal dimuat</p>
+      <p>Periksa koneksi internet Anda, lalu ketik ulang kata kuncinya.</p>
+    </div>`;
+
+  function loadPagefind(): Promise<any> {
+    instance ??= createInstance();
+    return instance;
+  }
+
+  async function createInstance() {
+    // Browser mengingat import() yang gagal per alamat, jadi percobaan ulang memakai alamat lain
+    const retry = importAttempt ? `?retry=${importAttempt}` : '';
+    const pagefindUrl = import.meta.env.BASE_URL.replace(/\/$/, '') + '/pagefind/pagefind.js' + retry;
+    const module = await import(/* @vite-ignore */ pagefindUrl).catch((error) => {
+      importAttempt++;
+      throw error;
+    });
+    const created = module.createInstance();
+    await created.init();
+    return created;
+  }
+
+  /** Pagefind menyimpan unduhan yang gagal selama instance-nya hidup */
+  function resetPagefind() {
+    instance?.then((old) => old.destroy()).catch(() => {});
+    instance = null;
   }
 
   // ── Search ───────────────────────────────────────
@@ -173,21 +191,39 @@
     debounceTimer = setTimeout(() => doSearch(input.value.trim()), 250);
   });
 
-  async function doSearch(query: string) {
-    if (!query) { results.innerHTML = ''; return; }
-    if (!pagefind) await loadPagefind();
-    if (!pagefind) { results.innerHTML = DEV_HINT; return; }
+  // Ada di setiap versi beranda; 0 hasil untuk kata ini berarti indeksnya tidak terunduh
+  const PROBE_WORD = 'agung';
 
+  async function fetchHits(query: string) {
+    const pagefind = await loadPagefind();
     const search = await pagefind.search(query);
-    const hits = await Promise.all(search.results.slice(0, 6).map((r: any) => r.data()));
-    if (query !== input.value.trim()) return;
+    // Pagefind menelan kegagalan unduh .pf_index dan melaporkannya sebagai 0 hasil
+    if (!search.results.length && !(await pagefind.search(PROBE_WORD)).results.length) {
+      throw new Error('Indeks pencarian tidak terunduh');
+    }
+    return Promise.all(search.results.slice(0, 6).map((r: any) => r.data()));
+  }
+
+  async function doSearch(query: string) {
+    const id = ++searchId;
+    if (!query) { results.innerHTML = ''; return; }
+    if (import.meta.env.DEV) { results.innerHTML = DEV_HINT; return; }
+
+    let hits: any[] | null = null;
+    for (let attempt = 0; attempt < 2 && !hits; attempt++) {
+      hits = await fetchHits(query).catch(() => null);
+      // Hanya pencarian terakhir yang boleh mengatur ulang Pagefind dan mengisi panel
+      if (id !== searchId) return;
+      if (!hits) resetPagefind();
+    }
+    activeIndex = -1;
+    if (!hits) { results.innerHTML = LOAD_ERROR; return; }
 
     if (hits.length === 0) {
       results.innerHTML = `<div class="px-5 py-8 text-center text-white/30 text-sm">Tidak ada hasil untuk "<strong class="text-white/50">${escHtml(query)}</strong>"</div>`;
       return;
     }
 
-    activeIndex = -1;
     results.innerHTML = hits.map((hit: any, i: number) => `
       <a
         href="${hit.url}"

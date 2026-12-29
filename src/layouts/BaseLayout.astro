@@ -157,17 +157,13 @@ const websiteSchema = {
       document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
     </script>
 
-    <!-- ── Posisi jangkar saat masuk lewat /#bagian ── -->
+    <!-- ── Gulir halus saat link diklik ──────────── -->
     <script>
-      // Pergantian font mengubah tinggi halaman setelah browser menghitung tujuan gulir
-      const anchor = document.getElementById(location.hash.slice(1));
-      if (anchor) {
-        let userMoved = false;
-        ['wheel', 'touchstart', 'keydown'].forEach(type =>
-          window.addEventListener(type, () => { userMoved = true; }, { once: true, passive: true })
-        );
-        document.fonts.ready.then(() => { if (!userMoved) anchor.scrollIntoView(); });
-      }
+      // Bila aktif sejak halaman dimuat, gulir halus membuat F5 dan Kembali melompat ke jangkar.
+      // Selama font belum siap, tinggi halaman masih berubah dan tujuan animasinya meleset.
+      document.addEventListener('click', () => {
+        if (document.fonts.status === 'loaded') document.documentElement.classList.add('smooth-scroll');
+      });
     </script>
 
     <!-- ── i18n — Language Toggle ────────────────── -->
