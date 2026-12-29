@@ -6,7 +6,7 @@ category: "Web Application / Point of Sales"
 tags: ["Astro", "Preact", "TypeScript", "TailwindCSS", "Supabase", "PostgreSQL", "Dexie.js", "PWA"]
 year: 2026
 status: "in development"
-featured: false
+featured: true
 thumbnail: "/images/projects/point-of-sales.svg"
 liveUrl: ""
 repoUrl: "https://github.com/AgungDwiSahputra/Point-of-Sales"

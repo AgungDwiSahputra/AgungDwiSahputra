@@ -6,7 +6,7 @@ category: "Developer Tools / AI Agent"
 tags: ["Python", "Strands Agents", "Amazon Bedrock", "AWS", "MCP", "CLI", "AI Agent"]
 year: 2026
 status: "in development"
-featured: false
+featured: true
 thumbnail: "/images/projects/maba-code.svg"
 liveUrl: ""
 repoUrl: "https://github.com/AgungDwiSahputra/maba-code"
