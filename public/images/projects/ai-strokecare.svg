@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg-sc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#100307"/>
+      <stop offset="100%" stop-color="#220811"/>
+    </linearGradient>
+    <linearGradient id="accent-sc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="bar-sc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="glow-sc" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="440" fill="url(#bg-sc)"/>
+
+  <!-- Background pattern -->
+  <g stroke="rgba(225,29,72,0.06)" stroke-width="1" fill="none"><circle cx="70" cy="60" r="30"/><circle cx="730" cy="380" r="30"/><circle cx="70" cy="60" r="55"/><circle cx="730" cy="380" r="55"/><circle cx="70" cy="60" r="80"/><circle cx="730" cy="380" r="80"/></g>
+
+  <ellipse cx="400" cy="210" rx="280" ry="160" fill="url(#glow-sc)"/>
+
+  <!-- Left card -->
+  <rect x="72" y="145" width="148" height="145" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(225,29,72,0.22)" stroke-width="1"/>
+  <text x="146" y="173" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(255,255,255,0.28)" text-anchor="middle">TOPIK EDUKASI</text>
+  <rect x="94" y="183" width="104" height="18" rx="9" fill="rgba(225,29,72,0.15)" stroke="rgba(225,29,72,0.4)" stroke-width="1"/>
+  <text x="146" y="195.5" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(253,164,175,0.95)" text-anchor="middle" font-weight="600">Pencegahan</text>
+  <rect x="94" y="205" width="104" height="18" rx="9" fill="rgba(225,29,72,0.15)" stroke="rgba(225,29,72,0.4)" stroke-width="1"/>
+  <text x="146" y="217.5" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(253,164,175,0.95)" text-anchor="middle" font-weight="600">Penanganan awal</text>
+  <rect x="94" y="227" width="104" height="18" rx="9" fill="rgba(225,29,72,0.15)" stroke="rgba(225,29,72,0.4)" stroke-width="1"/>
+  <text x="146" y="239.5" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(253,164,175,0.95)" text-anchor="middle" font-weight="600">Rehabilitasi</text>
+  <text x="146" y="258" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(253,164,175,0.7)" text-anchor="middle">Informasi awal</text>
+  <text x="146" y="273" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" text-anchor="middle">Bukan diagnosis</text>
+
+  <!-- Right card -->
+  <rect x="580" y="145" width="148" height="145" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(225,29,72,0.22)" stroke-width="1"/>
+  <text x="654" y="173" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(255,255,255,0.28)" text-anchor="middle">GEJALA DARURAT</text>
+  <text x="654" y="220" font-family="Inter, system-ui, sans-serif" font-size="32" fill="url(#accent-sc)" text-anchor="middle" font-weight="800">119</text>
+  <rect x="600" y="234" width="108" height="5" rx="2.5" fill="url(#bar-sc)" opacity="0.7"/>
+  <text x="654" y="258" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(253,164,175,0.7)" text-anchor="middle">Hubungi 119 atau UGD</text>
+  <text x="654" y="273" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" text-anchor="middle">Bukan pengganti dokter</text>
+
+  <!-- Central card -->
+  <rect x="222" y="110" width="356" height="218" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(225,29,72,0.3)" stroke-width="1"/>
+  <g transform="translate(366, 134)">
+    <path d="M8 0 h52 a8 8 0 0 1 8 8 v32 a8 8 0 0 1 -8 8 h-34 l-12 10 v-10 h-6 a8 8 0 0 1 -8 -8 v-32 a8 8 0 0 1 8 -8 z" fill="rgba(225,29,72,0.25)" stroke="rgba(253,164,175,0.55)" stroke-width="1.5"/>
+    <path d="M9 25 h12 l5 -12 l8 23 l6 -15 l3 4 h16" fill="none" stroke="url(#accent-sc)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="400" y="222" font-family="Inter, system-ui, sans-serif" font-size="17" fill="rgba(255,255,255,0.92)" text-anchor="middle" font-weight="700">AI StrokeCare</text>
+  <text x="400" y="245" font-family="Inter, system-ui, sans-serif" font-size="10" fill="rgba(253,164,175,0.82)" text-anchor="middle" letter-spacing="2">EDUKASI STROKE · CHATBOT</text>
+
+  <!-- Tech badges -->
+  <rect x="306.5" y="274" width="53" height="20" rx="10" fill="rgba(225,29,72,0.15)" stroke="rgba(225,29,72,0.35)" stroke-width="1"/>
+  <text x="333" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(253,164,175,0.95)" text-anchor="middle" font-weight="600">Node.js</text>
+  <rect x="367.5" y="274" width="70" height="20" rx="10" fill="rgba(225,29,72,0.15)" stroke="rgba(225,29,72,0.35)" stroke-width="1"/>
+  <text x="402.5" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(253,164,175,0.95)" text-anchor="middle" font-weight="600">Express.js</text>
+  <rect x="445.5" y="274" width="48" height="20" rx="10" fill="rgba(225,29,72,0.15)" stroke="rgba(225,29,72,0.35)" stroke-width="1"/>
+  <text x="469.5" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(253,164,175,0.95)" text-anchor="middle" font-weight="600">Gemini</text>
+
+  <text x="400" y="420" font-family="Inter, system-ui, sans-serif" font-size="10" fill="rgba(255,255,255,0.18)" text-anchor="middle">Agung Dwi Sahputra · Portfolio</text>
+</svg>

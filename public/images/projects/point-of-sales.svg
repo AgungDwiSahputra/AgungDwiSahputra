@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg-pos" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060d02"/>
+      <stop offset="100%" stop-color="#0f1c06"/>
+    </linearGradient>
+    <linearGradient id="accent-pos" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="bar-pos" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#65a30d"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="glow-pos" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#65a30d" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#65a30d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="440" fill="url(#bg-pos)"/>
+
+  <!-- Background pattern -->
+  <g fill="rgba(101,163,13,0.09)"><circle cx="50" cy="50" r="1.5"/><circle cx="100" cy="50" r="1.5"/><circle cx="150" cy="50" r="1.5"/><circle cx="650" cy="50" r="1.5"/><circle cx="700" cy="50" r="1.5"/><circle cx="750" cy="50" r="1.5"/><circle cx="50" cy="100" r="1.5"/><circle cx="100" cy="100" r="1.5"/><circle cx="150" cy="100" r="1.5"/><circle cx="650" cy="100" r="1.5"/><circle cx="700" cy="100" r="1.5"/><circle cx="750" cy="100" r="1.5"/><circle cx="50" cy="340" r="1.5"/><circle cx="100" cy="340" r="1.5"/><circle cx="150" cy="340" r="1.5"/><circle cx="650" cy="340" r="1.5"/><circle cx="700" cy="340" r="1.5"/><circle cx="750" cy="340" r="1.5"/><circle cx="50" cy="380" r="1.5"/><circle cx="100" cy="380" r="1.5"/><circle cx="150" cy="380" r="1.5"/><circle cx="650" cy="380" r="1.5"/><circle cx="700" cy="380" r="1.5"/><circle cx="750" cy="380" r="1.5"/></g>
+
+  <ellipse cx="400" cy="210" rx="280" ry="160" fill="url(#glow-pos)"/>
+
+  <!-- Left card -->
+  <rect x="72" y="145" width="148" height="145" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(101,163,13,0.22)" stroke-width="1"/>
+  <text x="146" y="173" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(255,255,255,0.28)" text-anchor="middle">OFFLINE-FIRST</text>
+  <rect x="96" y="194" width="26" height="42" rx="4" fill="rgba(101,163,13,0.25)" stroke="rgba(190,242,100,0.5)" stroke-width="1.5"/>
+  <path d="M130 215 H156" stroke="url(#bar-pos)" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <path d="M168 228 h24 a9 9 0 0 0 1 -18 a13 13 0 0 0 -25 -2 a10 10 0 0 0 0 20 z" fill="rgba(101,163,13,0.3)" stroke="rgba(190,242,100,0.55)" stroke-width="1.5"/>
+  <text x="146" y="258" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(190,242,100,0.7)" text-anchor="middle">Simpan di perangkat</text>
+  <text x="146" y="273" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" text-anchor="middle">Sinkron saat online</text>
+
+  <!-- Right card -->
+  <rect x="580" y="145" width="148" height="145" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(101,163,13,0.22)" stroke-width="1"/>
+  <text x="654" y="173" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(255,255,255,0.28)" text-anchor="middle">CETAK STRUK</text>
+  <path d="M634 186 h40 v52 l-6.7 -5 l-6.7 5 l-6.6 -5 l-6.7 5 l-6.6 -5 l-6.7 5 z" fill="rgba(101,163,13,0.22)" stroke="rgba(190,242,100,0.5)" stroke-width="1.5"/>
+  <g fill="rgba(255,255,255,0.22)"><rect x="641" y="196" width="26" height="3" rx="1.5"/><rect x="641" y="204" width="18" height="3" rx="1.5"/><rect x="641" y="212" width="22" height="3" rx="1.5"/></g>
+  <rect x="641" y="221" width="26" height="4" rx="2" fill="url(#bar-pos)"/>
+  <text x="654" y="258" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(190,242,100,0.7)" text-anchor="middle">Printer thermal</text>
+  <text x="654" y="273" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" text-anchor="middle">Web Bluetooth</text>
+
+  <!-- Central card -->
+  <rect x="222" y="110" width="356" height="218" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(101,163,13,0.3)" stroke-width="1"/>
+  <g transform="translate(370, 134)">
+    <rect x="12" y="0" width="36" height="18" rx="3" fill="rgba(101,163,13,0.3)" stroke="rgba(190,242,100,0.6)" stroke-width="1.5"/>
+    <path d="M6 22 h48 l6 24 h-60 z" fill="url(#accent-pos)" opacity="0.85"/>
+    <g fill="rgba(0,0,0,0.35)"><rect x="14" y="27" width="8" height="5" rx="1"/><rect x="26" y="27" width="8" height="5" rx="1"/><rect x="38" y="27" width="8" height="5" rx="1"/><rect x="13" y="36" width="8" height="5" rx="1"/><rect x="26" y="36" width="8" height="5" rx="1"/><rect x="39" y="36" width="8" height="5" rx="1"/></g>
+    <rect x="0" y="48" width="60" height="10" rx="3" fill="rgba(101,163,13,0.45)" stroke="rgba(190,242,100,0.6)" stroke-width="1.5"/>
+  </g>
+
+  <text x="400" y="222" font-family="Inter, system-ui, sans-serif" font-size="17" fill="rgba(255,255,255,0.92)" text-anchor="middle" font-weight="700">Point-of-Sales</text>
+  <text x="400" y="245" font-family="Inter, system-ui, sans-serif" font-size="10" fill="rgba(190,242,100,0.82)" text-anchor="middle" letter-spacing="2">OFFLINE-FIRST · KASIR · PWA</text>
+
+  <!-- Tech badges -->
+  <rect x="317.5" y="274" width="42" height="20" rx="10" fill="rgba(101,163,13,0.15)" stroke="rgba(101,163,13,0.35)" stroke-width="1"/>
+  <text x="338.5" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(190,242,100,0.95)" text-anchor="middle" font-weight="600">Astro</text>
+  <rect x="367.5" y="274" width="48" height="20" rx="10" fill="rgba(101,163,13,0.15)" stroke="rgba(101,163,13,0.35)" stroke-width="1"/>
+  <text x="391.5" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(190,242,100,0.95)" text-anchor="middle" font-weight="600">Preact</text>
+  <rect x="423.5" y="274" width="59" height="20" rx="10" fill="rgba(101,163,13,0.15)" stroke="rgba(101,163,13,0.35)" stroke-width="1"/>
+  <text x="453" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(190,242,100,0.95)" text-anchor="middle" font-weight="600">Supabase</text>
+
+  <text x="400" y="420" font-family="Inter, system-ui, sans-serif" font-size="10" fill="rgba(255,255,255,0.18)" text-anchor="middle">Agung Dwi Sahputra · Portfolio</text>
+</svg>
