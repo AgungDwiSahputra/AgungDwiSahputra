@@ -38,11 +38,11 @@
       "endYear": 2026,
       "current": false,
       "highlights": [
-        "Membangun dan mengustomisasi produk digital sesuai kebutuhan bisnis, memastikan seluruh fitur berfungsi optimal dan memenuhi ekspektasi pengguna akhir",
         "Memangkas waktu siklus pengembangan fitur sebesar 25% melalui penerapan komponen kode yang dapat digunakan kembali (reusable components)",
         "Mencapai uptime sistem sebesar 99,95% melalui pemantauan proaktif dan penyelesaian lebih dari 50 bug kritis per kuartal",
         "Meningkatkan skor kecepatan halaman dari 54 menjadi 90/100 (Google Lighthouse, desktop) melalui optimasi aset digital",
-        "Memangkas waktu respons server sebesar 60% (dari 2,1 detik menjadi 0,8 detik) melalui optimasi kueri basis data"
+        "Memangkas waktu respons server sebesar 60% (dari 2,1 detik menjadi 0,8 detik) melalui optimasi kueri basis data",
+        "Membangun dan mengustomisasi produk digital sesuai kebutuhan bisnis, memastikan seluruh fitur berfungsi optimal dan memenuhi ekspektasi pengguna akhir"
       ],
       "tags": ["Web Development", "Laravel", "Performance Optimization", "Bug Fixing"]
     },
