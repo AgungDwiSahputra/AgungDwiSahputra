@@ -12,6 +12,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 <BaseLayout
   title="Proyek — Agung Dwi Sahputra"
+  titleEn="Projects — Agung Dwi Sahputra"
   description="Katalog proyek web development dan GIS yang telah dikerjakan oleh Agung Dwi Sahputra."
 >
   <section class="pt-28 pb-24 px-4 sm:px-6 lg:px-8">
@@ -26,11 +27,15 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
           <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
           </svg>
-          Kembali ke Beranda
+          <span data-i18n="common.back_home">Kembali ke Beranda</span>
         </a>
         <p class="section-label">Portfolio</p>
-        <h1 class="text-3xl lg:text-4xl font-bold text-white">Semua Proyek</h1>
-        <p class="text-white/45 mt-2 text-sm">
+        <h1 class="text-3xl lg:text-4xl font-bold text-white" data-i18n="catalog.title">Semua Proyek</h1>
+        <p
+          class="text-white/45 mt-2 text-sm"
+          data-text-id={`${sorted.length} proyek · Web Development, GIS, dan lebih banyak lagi.`}
+          data-text-en={`${sorted.length} projects · Web Development, GIS, and many more.`}
+        >
           {sorted.length} proyek · Web Development, GIS, dan lebih banyak lagi.
         </p>
       </div>
@@ -41,6 +46,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         id="filter-chips"
         role="group"
         aria-label="Filter kategori proyek"
+        data-label-id="Filter kategori proyek"
+        data-label-en="Filter projects by category"
         data-animate
         data-delay="100"
       >
@@ -49,6 +56,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
             class="filter-chip px-4 py-1.5 rounded-full text-sm font-medium transition-all duration-200 border"
             data-filter={cat}
             aria-pressed={cat === 'Semua' ? 'true' : 'false'}
+            data-i18n={cat === 'Semua' ? 'catalog.all' : undefined}
           >
             {cat}
           </button>
@@ -77,7 +85,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
       <!-- Empty state -->
       <div id="empty-state" class="hidden text-center py-20" aria-live="polite">
-        <p class="text-white/30 text-sm">Tidak ada proyek untuk kategori ini.</p>
+        <p class="text-white/30 text-sm" data-i18n="catalog.empty">Tidak ada proyek untuk kategori ini.</p>
       </div>
 
     </div>
