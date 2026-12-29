@@ -39,7 +39,6 @@
 }
 
 html {
-  scroll-behavior: smooth;
   font-family: var(--font-sans);
 }
 
@@ -109,8 +108,12 @@ body {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
-  html {
-    scroll-behavior: auto;
+}
+
+/* Kelas dipasang skrip di BaseLayout setelah klik pertama */
+@media (prefers-reduced-motion: no-preference) {
+  html.smooth-scroll {
+    scroll-behavior: smooth;
   }
 }
 

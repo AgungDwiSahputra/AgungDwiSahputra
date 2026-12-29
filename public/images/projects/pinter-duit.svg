@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg-pd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0a02"/>
+      <stop offset="100%" stop-color="#1c1705"/>
+    </linearGradient>
+    <linearGradient id="accent-pd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <linearGradient id="bar-pd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <linearGradient id="glow-pd" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ca8a04" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#ca8a04" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="440" fill="url(#bg-pd)"/>
+
+  <!-- Background pattern -->
+  <g fill="rgba(202,138,4,0.09)"><circle cx="50" cy="50" r="1.5"/><circle cx="100" cy="50" r="1.5"/><circle cx="150" cy="50" r="1.5"/><circle cx="650" cy="50" r="1.5"/><circle cx="700" cy="50" r="1.5"/><circle cx="750" cy="50" r="1.5"/><circle cx="50" cy="100" r="1.5"/><circle cx="100" cy="100" r="1.5"/><circle cx="150" cy="100" r="1.5"/><circle cx="650" cy="100" r="1.5"/><circle cx="700" cy="100" r="1.5"/><circle cx="750" cy="100" r="1.5"/><circle cx="50" cy="340" r="1.5"/><circle cx="100" cy="340" r="1.5"/><circle cx="150" cy="340" r="1.5"/><circle cx="650" cy="340" r="1.5"/><circle cx="700" cy="340" r="1.5"/><circle cx="750" cy="340" r="1.5"/><circle cx="50" cy="380" r="1.5"/><circle cx="100" cy="380" r="1.5"/><circle cx="150" cy="380" r="1.5"/><circle cx="650" cy="380" r="1.5"/><circle cx="700" cy="380" r="1.5"/><circle cx="750" cy="380" r="1.5"/></g>
+
+  <ellipse cx="400" cy="210" rx="280" ry="160" fill="url(#glow-pd)"/>
+
+  <!-- Left card -->
+  <rect x="72" y="145" width="148" height="145" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(202,138,4,0.22)" stroke-width="1"/>
+  <text x="146" y="173" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(255,255,255,0.28)" text-anchor="middle">LANGGANAN BERULANG</text>
+  <circle cx="100" cy="194" r="5" fill="rgba(202,138,4,0.45)"/><rect x="112" y="191.5" width="50" height="5" rx="2.5" fill="rgba(255,255,255,0.14)"/><path d="M184 191 a5 5 0 1 1 -5 -2" fill="none" stroke="rgba(253,224,71,0.7)" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="100" cy="213" r="5" fill="rgba(202,138,4,0.45)"/><rect x="112" y="210.5" width="40" height="5" rx="2.5" fill="rgba(255,255,255,0.14)"/><path d="M184 210 a5 5 0 1 1 -5 -2" fill="none" stroke="rgba(253,224,71,0.7)" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="100" cy="232" r="5" fill="rgba(202,138,4,0.45)"/><rect x="112" y="229.5" width="56" height="5" rx="2.5" fill="rgba(255,255,255,0.14)"/><path d="M184 229 a5 5 0 1 1 -5 -2" fill="none" stroke="rgba(253,224,71,0.7)" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="146" y="258" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(253,224,71,0.7)" text-anchor="middle">Deteksi otomatis</text>
+  <text x="146" y="273" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" text-anchor="middle">Dari riwayat transaksi</text>
+
+  <!-- Right card -->
+  <rect x="580" y="145" width="148" height="145" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(202,138,4,0.22)" stroke-width="1"/>
+  <text x="654" y="173" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(255,255,255,0.28)" text-anchor="middle">RAPORT BULANAN</text>
+  <g fill="rgba(202,138,4,0.4)"><rect x="616" y="212" width="14" height="28" rx="3"/><rect x="636" y="200" width="14" height="40" rx="3"/><rect x="676" y="218" width="14" height="22" rx="3"/></g>
+  <rect x="656" y="188" width="14" height="52" rx="3" fill="url(#bar-pd)"/>
+  <text x="654" y="258" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(253,224,71,0.7)" text-anchor="middle">Ringkasan pengeluaran</text>
+  <text x="654" y="273" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" text-anchor="middle">Unduh sebagai PNG</text>
+
+  <!-- Central card -->
+  <rect x="222" y="110" width="356" height="218" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(202,138,4,0.3)" stroke-width="1"/>
+  <g transform="translate(367, 138)">
+    <path d="M8 10 L50 0 v10" fill="rgba(202,138,4,0.3)" stroke="rgba(253,224,71,0.5)" stroke-width="1.5" stroke-linejoin="round"/>
+    <rect x="0" y="10" width="62" height="42" rx="6" fill="rgba(202,138,4,0.28)" stroke="rgba(253,224,71,0.6)" stroke-width="1.5"/>
+    <rect x="42" y="23" width="26" height="16" rx="5" fill="url(#accent-pd)" opacity="0.9"/>
+    <circle cx="51" cy="31" r="3" fill="rgba(0,0,0,0.45)"/>
+    <rect x="9" y="22" width="22" height="3" rx="1.5" fill="rgba(255,255,255,0.2)"/><rect x="9" y="30" width="15" height="3" rx="1.5" fill="rgba(255,255,255,0.2)"/>
+  </g>
+
+  <text x="400" y="222" font-family="Inter, system-ui, sans-serif" font-size="17" fill="rgba(255,255,255,0.92)" text-anchor="middle" font-weight="700">Pinter Duit</text>
+  <text x="400" y="245" font-family="Inter, system-ui, sans-serif" font-size="10" fill="rgba(253,224,71,0.82)" text-anchor="middle" letter-spacing="2">KEUANGAN PRIBADI · AI</text>
+
+  <!-- Tech badges -->
+  <rect x="312" y="274" width="53" height="20" rx="10" fill="rgba(202,138,4,0.15)" stroke="rgba(202,138,4,0.35)" stroke-width="1"/>
+  <text x="338.5" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(253,224,71,0.95)" text-anchor="middle" font-weight="600">Laravel</text>
+  <rect x="373" y="274" width="59" height="20" rx="10" fill="rgba(202,138,4,0.15)" stroke="rgba(202,138,4,0.35)" stroke-width="1"/>
+  <text x="402.5" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(253,224,71,0.95)" text-anchor="middle" font-weight="600">Livewire</text>
+  <rect x="440" y="274" width="48" height="20" rx="10" fill="rgba(202,138,4,0.15)" stroke="rgba(202,138,4,0.35)" stroke-width="1"/>
+  <text x="464" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(253,224,71,0.95)" text-anchor="middle" font-weight="600">Gemini</text>
+
+  <text x="400" y="420" font-family="Inter, system-ui, sans-serif" font-size="10" fill="rgba(255,255,255,0.18)" text-anchor="middle">Agung Dwi Sahputra · Portfolio</text>
+</svg>

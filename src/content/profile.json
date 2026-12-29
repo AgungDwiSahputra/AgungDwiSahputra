@@ -1,13 +1,15 @@
 {
   "name": "Agung Dwi Sahputra",
-  "headline": "Full-Stack Web Developer",
-  "subheadline": "3+ Years of Experience | BNSP Certified System Analyst | Bachelor's in Information Systems",
-  "bio": "Experienced Web Developer with 3 years of expertise in Laravel, building responsive, dynamic, and scalable web applications. Proficient in SOLID principles, clean coding practices, and modern frameworks like Bootstrap and TailwindCSS. Focus on optimized database design, SEO, and fast load speeds. Proven track record of on-time project delivery, providing clients with maintainable solutions and strategic recommendations for product growth.",
+  "headline": "AI & Data Engineer | Full-Stack Web Developer",
+  "subheadline": "4+ Years of Experience | BNSP Certified System Analyst | Bachelor's in Information Systems",
+  "bio": {
+    "id": "AI & Data Engineer yang berfokus membangun data pipeline yang skalabel, mengoptimalkan platform data, dan mengintegrasikan layanan cloud AWS dengan Generative AI untuk mengubah data menjadi insight bisnis yang dapat ditindaklanjuti. Memiliki 4+ tahun pengalaman di pemrograman web, menguasai Laravel, prinsip SOLID, clean code, serta framework modern seperti Bootstrap dan TailwindCSS, dengan fokus pada desain database yang optimal, SEO, dan kecepatan muat.",
+    "en": "AI & Data Engineer focused on building scalable data pipelines, optimizing data platforms, and integrating AWS cloud services with Generative AI to transform data into actionable business insights. Brings 4+ years of experience in web programming, proficient in Laravel, SOLID principles, clean code, and modern frameworks like Bootstrap and TailwindCSS, with a focus on optimized database design, SEO, and fast load speeds."
+  },
   "location": "Jakarta, Indonesia",
   "email": "agungdwisahputra@gmail.com",
-  "phone": "082110860615",
   "photo": "/images/profile.jpg",
-  "cv": "/cv/agung-cv.pdf",
+  "cv": null,
   "social": {
     "linkedin": "https://www.linkedin.com/in/agung-ds20",
     "github": "https://github.com/AgungDwiSahputra",

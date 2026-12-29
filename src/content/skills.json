@@ -11,7 +11,8 @@
         { "name": "TailwindCSS", "level": 92 },
         { "name": "Bootstrap", "level": 95 },
         { "name": "React", "level": 70 },
-        { "name": "Vue.js", "level": 65 }
+        { "name": "Vue.js", "level": 65 },
+        { "name": "Astro", "level": 75 }
       ]
     },
     {
@@ -22,7 +23,8 @@
         { "name": "PHP / Laravel", "level": 90 },
         { "name": "ASP.NET / C#", "level": 80 },
         { "name": "Node.js", "level": 75 },
-        { "name": "RESTful API", "level": 85 }
+        { "name": "RESTful API", "level": 85 },
+        { "name": "Python", "level": 75 }
       ]
     },
     {
@@ -31,7 +33,8 @@
       "icon": "database",
       "skills": [
         { "name": "MySQL", "level": 95 },
-        { "name": "SQL Server", "level": 87 }
+        { "name": "SQL Server", "level": 87 },
+        { "name": "Supabase / PostgreSQL", "level": 80 }
       ]
     },
     {
@@ -44,7 +47,8 @@
         { "name": "Postman", "level": 90 },
 		{ "name": "Notion", "level": 99 },
 		{ "name": "Google AI Studio", "level": 85 },
-        { "name": "GitHub Actions", "level": 65 }
+        { "name": "GitHub Actions", "level": 65 },
+        { "name": "AWS", "level": 85 }
       ]
     },
     {
