@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg-mc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0310"/>
+      <stop offset="100%" stop-color="#1d0824"/>
+    </linearGradient>
+    <linearGradient id="accent-mc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e879f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="bar-mc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c026d3"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="glow-mc" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#c026d3" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#c026d3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="440" fill="url(#bg-mc)"/>
+
+  <!-- Background pattern -->
+  <g stroke="rgba(192,38,211,0.06)" stroke-width="1"><line x1="30" y1="40" x2="210" y2="40"/><line x1="590" y1="40" x2="770" y2="40"/><line x1="30" y1="80" x2="210" y2="80"/><line x1="590" y1="80" x2="770" y2="80"/><line x1="30" y1="360" x2="210" y2="360"/><line x1="590" y1="360" x2="770" y2="360"/><line x1="30" y1="400" x2="210" y2="400"/><line x1="590" y1="400" x2="770" y2="400"/></g>
+
+  <ellipse cx="400" cy="210" rx="280" ry="160" fill="url(#glow-mc)"/>
+
+  <!-- Left card -->
+  <rect x="72" y="145" width="148" height="145" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(192,38,211,0.22)" stroke-width="1"/>
+  <text x="146" y="173" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(255,255,255,0.28)" text-anchor="middle">IZIN BERLAPIS</text>
+  <rect x="108" y="183" width="76" height="18" rx="9" fill="rgba(192,38,211,0.3)" stroke="rgba(192,38,211,0.4)" stroke-width="1"/>
+  <text x="146" y="195.5" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(240,171,252,0.95)" text-anchor="middle" font-weight="600">deny</text>
+  <rect x="108" y="205" width="76" height="18" rx="9" fill="rgba(192,38,211,0.2)" stroke="rgba(192,38,211,0.4)" stroke-width="1"/>
+  <text x="146" y="217.5" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(240,171,252,0.95)" text-anchor="middle" font-weight="600">ask</text>
+  <rect x="108" y="227" width="76" height="18" rx="9" fill="rgba(192,38,211,0.1)" stroke="rgba(192,38,211,0.4)" stroke-width="1"/>
+  <text x="146" y="239.5" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(240,171,252,0.95)" text-anchor="middle" font-weight="600">allow</text>
+  <text x="146" y="258" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(240,171,252,0.7)" text-anchor="middle">Diperiksa berurutan</text>
+  <text x="146" y="273" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" text-anchor="middle">Sebelum agen bertindak</text>
+
+  <!-- Right card -->
+  <rect x="580" y="145" width="148" height="145" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(192,38,211,0.22)" stroke-width="1"/>
+  <text x="654" y="173" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(255,255,255,0.28)" text-anchor="middle">SUB-AGEN</text>
+  <g stroke="rgba(240,171,252,0.35)" stroke-width="1.5"><line x1="654" y1="198" x2="620" y2="230"/><line x1="654" y1="198" x2="654" y2="230"/><line x1="654" y1="198" x2="688" y2="230"/></g>
+  <circle cx="654" cy="196" r="10" fill="url(#accent-mc)"/>
+  <g fill="rgba(192,38,211,0.35)" stroke="rgba(240,171,252,0.55)" stroke-width="1.5"><circle cx="620" cy="233" r="7"/><circle cx="654" cy="233" r="7"/><circle cx="688" cy="233" r="7"/></g>
+  <text x="654" y="258" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(240,171,252,0.7)" text-anchor="middle">Konteks terpisah</text>
+  <text x="654" y="273" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" text-anchor="middle">Skills · Hooks</text>
+
+  <!-- Central card -->
+  <rect x="222" y="110" width="356" height="218" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(192,38,211,0.3)" stroke-width="1"/>
+  <g transform="translate(364, 136)">
+    <rect x="0" y="0" width="72" height="54" rx="6" fill="rgba(192,38,211,0.22)" stroke="rgba(240,171,252,0.55)" stroke-width="1.5"/>
+    <line x1="0" y1="13" x2="72" y2="13" stroke="rgba(240,171,252,0.35)" stroke-width="1"/>
+    <g fill="rgba(240,171,252,0.6)"><circle cx="8" cy="6.5" r="2"/><circle cx="15" cy="6.5" r="2"/><circle cx="22" cy="6.5" r="2"/></g>
+    <path d="M13 25 l9 8 l-9 8" fill="none" stroke="url(#accent-mc)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="30" y="38" width="20" height="3" rx="1.5" fill="rgba(240,171,252,0.85)"/>
+  </g>
+
+  <text x="400" y="222" font-family="Inter, system-ui, sans-serif" font-size="17" fill="rgba(255,255,255,0.92)" text-anchor="middle" font-weight="700">MABA Code</text>
+  <text x="400" y="245" font-family="Inter, system-ui, sans-serif" font-size="10" fill="rgba(240,171,252,0.82)" text-anchor="middle" letter-spacing="2">AI AGENT · TERMINAL · MCP</text>
+
+  <!-- Tech badges -->
+  <rect x="295.5" y="274" width="48" height="20" rx="10" fill="rgba(192,38,211,0.15)" stroke="rgba(192,38,211,0.35)" stroke-width="1"/>
+  <text x="319.5" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(240,171,252,0.95)" text-anchor="middle" font-weight="600">Python</text>
+  <rect x="351.5" y="274" width="92" height="20" rx="10" fill="rgba(192,38,211,0.15)" stroke="rgba(192,38,211,0.35)" stroke-width="1"/>
+  <text x="397.5" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(240,171,252,0.95)" text-anchor="middle" font-weight="600">Strands Agents</text>
+  <rect x="451.5" y="274" width="53" height="20" rx="10" fill="rgba(192,38,211,0.15)" stroke="rgba(192,38,211,0.35)" stroke-width="1"/>
+  <text x="478" y="288" font-family="Inter, system-ui, sans-serif" font-size="9.5" fill="rgba(240,171,252,0.95)" text-anchor="middle" font-weight="600">Bedrock</text>
+
+  <text x="400" y="420" font-family="Inter, system-ui, sans-serif" font-size="10" fill="rgba(255,255,255,0.18)" text-anchor="middle">Agung Dwi Sahputra · Portfolio</text>
+</svg>
