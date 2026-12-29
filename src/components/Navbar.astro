@@ -5,10 +5,10 @@ import profileData from '../content/profile.json';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 const navItems = [
-  { label: 'Tentang',  key: 'nav.about',    href: '#about'    },
-  { label: 'Keahlian', key: 'nav.skills',   href: '#skills'   },
-  { label: 'Proyek',   key: 'nav.projects', href: '#projects' },
-  { label: 'Kontak',   key: 'nav.contact',  href: '#contact'  },
+  { label: 'Tentang',  key: 'nav.about',    href: `${base}/#about`    },
+  { label: 'Keahlian', key: 'nav.skills',   href: `${base}/#skills`   },
+  { label: 'Proyek',   key: 'nav.projects', href: `${base}/#projects` },
+  { label: 'Kontak',   key: 'nav.contact',  href: `${base}/#contact`  },
 ];
 ---
 
