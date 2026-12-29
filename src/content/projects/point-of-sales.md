@@ -1,7 +1,7 @@
 ---
 title: "Point-of-Sales"
 slug: "point-of-sales"
-description: "Aplikasi kasir offline-first untuk toko kecil: transaksi tetap tersimpan saat internet putus, lalu terkirim otomatis ke server ketika koneksi kembali."
+description: "Aplikasi kasir offline-first untuk toko kecil. Transaksi tersimpan di perangkat dan tersinkron saat kembali online."
 category: "Web Application / Point of Sales"
 tags: ["Astro", "Preact", "TypeScript", "TailwindCSS", "Supabase", "PostgreSQL", "Dexie.js", "PWA"]
 year: 2026

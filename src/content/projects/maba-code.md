@@ -1,7 +1,7 @@
 ---
 title: "MABA Code"
 slug: "maba-code"
-description: "Asisten coding agentik di terminal yang dibangun di atas Strands Agents dan Amazon Bedrock, dengan izin berlapis sebelum agen mengubah file atau menjalankan perintah."
+description: "Asisten coding agentik di terminal, dibangun di atas Strands Agents dan Amazon Bedrock dengan izin berlapis."
 category: "Developer Tools / AI Agent"
 tags: ["Python", "Strands Agents", "Amazon Bedrock", "AWS", "MCP", "CLI", "AI Agent"]
 year: 2026

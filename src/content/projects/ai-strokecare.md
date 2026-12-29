@@ -1,7 +1,7 @@
 ---
 title: "AI StrokeCare"
 slug: "ai-strokecare"
-description: "Chatbot edukasi seputar stroke dan kesehatan umum berbasis Google Gemini. Memberi informasi awal, bukan diagnosis, dan bukan pengganti konsultasi dengan dokter."
+description: "Chatbot edukasi stroke berbasis Google Gemini. Bukan alat diagnosis dan bukan pengganti dokter."
 category: "Web Application / Health Education"
 tags: ["Node.js", "Express.js", "Google Gemini", "JavaScript", "HTML", "CSS", "Chatbot"]
 year: 2026

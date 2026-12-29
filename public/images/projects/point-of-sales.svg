@@ -29,7 +29,7 @@
   <rect x="72" y="145" width="148" height="145" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(101,163,13,0.22)" stroke-width="1"/>
   <text x="146" y="173" font-family="Inter, system-ui, sans-serif" font-size="9" fill="rgba(255,255,255,0.28)" text-anchor="middle">OFFLINE-FIRST</text>
   <rect x="96" y="194" width="26" height="42" rx="4" fill="rgba(101,163,13,0.25)" stroke="rgba(190,242,100,0.5)" stroke-width="1.5"/>
-  <path d="M130 215 H156" stroke="url(#bar-pos)" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <path d="M130 215 H156" stroke="#a3e635" stroke-width="2.5" stroke-dasharray="5 4"/>
   <path d="M168 228 h24 a9 9 0 0 0 1 -18 a13 13 0 0 0 -25 -2 a10 10 0 0 0 0 20 z" fill="rgba(101,163,13,0.3)" stroke="rgba(190,242,100,0.55)" stroke-width="1.5"/>
   <text x="146" y="258" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(190,242,100,0.7)" text-anchor="middle">Simpan di perangkat</text>
   <text x="146" y="273" font-family="Inter, system-ui, sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" text-anchor="middle">Sinkron saat online</text>

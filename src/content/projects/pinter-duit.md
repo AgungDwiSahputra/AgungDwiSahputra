@@ -1,7 +1,7 @@
 ---
 title: "Pinter Duit"
 slug: "pinter-duit"
-description: "Purwarupa asisten keuangan pribadi berbasis AI: mendeteksi langganan berulang, memperkirakan PPh 21, dan merangkum pengeluaran bulanan langsung dari browser."
+description: "Purwarupa asisten keuangan berbasis AI untuk memantau langganan, estimasi PPh 21, dan pengeluaran bulanan."
 category: "Web Application / FinTech"
 tags: ["Laravel", "Livewire", "PHP", "TailwindCSS", "Google Gemini", "Pest"]
 year: 2026
