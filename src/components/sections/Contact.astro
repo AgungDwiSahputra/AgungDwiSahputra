@@ -262,6 +262,7 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
   // ── Submit ───────────────────────────────────────
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
+    errorBanner?.classList.add('hidden');
 
     const v1 = validateField('contact-name',    'name-error');
     const v2 = validateField('contact-email',   'email-error');
@@ -274,7 +275,6 @@ const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
     setButtonText('Mengirim...', 'Sending...');
     btnIconSend.classList.add('hidden');
     btnIconLoad.classList.remove('hidden');
-    errorBanner.classList.add('hidden');
 
     try {
       const data = new FormData(form);
