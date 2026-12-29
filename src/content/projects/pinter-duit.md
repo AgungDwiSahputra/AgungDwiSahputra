@@ -20,7 +20,7 @@ outcomes:
 
 **Pinter Duit** adalah asisten keuangan pribadi berbasis web. Gagasannya adalah membantu masyarakat Indonesia memahami pengeluaran tanpa pencatatan manual, langsung dari browser tanpa memasang aplikasi *native*. Tampilannya dirancang *mobile-first*.
 
-Proyek ini masih berupa **purwarupa**. Analisis langganan, kalkulator pajak, perhitungan dana menganggur, dan raport bulanan sudah ada di dalam kode. Layanan sinkronisasi rekening masih diarahkan ke lingkungan *sandbox* penyedia Open Finance, dan pengiriman pesan pengingat ke WhatsApp belum tersambung.
+Proyek ini masih berupa **purwarupa**. Analisis langganan, kalkulator pajak, perhitungan dana menganggur, dan raport bulanan sudah ada di dalam kode. Layanan sinkronisasi rekening sudah ditulis untuk lingkungan *sandbox* penyedia Open Finance, tetapi belum dipanggil dari aplikasi. Pengiriman pesan pengingat ke WhatsApp juga belum tersambung.
 
 ## Tech Stack
 
