@@ -1,14 +1,26 @@
 {
   "work": [
     {
-      "id": "kpn-plantations",
-      "role": "GIS Web Programming",
+      "id": "kpn-plantations-data-engineer",
+      "role": "Data Engineer",
       "company": "KPN Plantations",
       "location": "South Jakarta",
-      "period": "Jan 2026 – Sekarang",
+      "period": "Okt 2026 – Sekarang",
       "startYear": 2026,
       "endYear": null,
       "current": true,
+      "highlights": [],
+      "tags": []
+    },
+    {
+      "id": "kpn-plantations-web-programmer",
+      "role": "Web Programmer",
+      "company": "KPN Plantations",
+      "location": "South Jakarta",
+      "period": "Jan 2026 – Okt 2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "current": false,
       "highlights": [
         "Mengembangkan aplikasi website berbasis GIS untuk pemantauan perkebunan kelapa sawit di berbagai wilayah operasional",
         "Berkoordinasi aktif dengan pimpinan dalam perencanaan pengembangan website guna mendukung pengelolaan perkebunan yang efisien dan terukur",
@@ -19,7 +31,7 @@
     {
       "id": "mega-harapan",
       "role": "Web Developer",
-      "company": "PT. Mega Harapan Mulia",
+      "company": "PT. Mega Harapan Mulia (Kelas.com)",
       "location": "Jakarta Barat",
       "period": "Feb 2023 – Jan 2026",
       "startYear": 2023,
@@ -29,7 +41,7 @@
         "Membangun dan mengustomisasi produk digital sesuai kebutuhan bisnis, memastikan seluruh fitur berfungsi optimal dan memenuhi ekspektasi pengguna akhir",
         "Memangkas waktu siklus pengembangan fitur sebesar 25% melalui penerapan komponen kode yang dapat digunakan kembali (reusable components)",
         "Mencapai uptime sistem sebesar 99,95% melalui pemantauan proaktif dan penyelesaian lebih dari 50 bug kritis per kuartal",
-        "Meningkatkan skor kecepatan halaman dari 54 menjadi 86/100 (Google Lighthouse) melalui optimasi aset digital",
+        "Meningkatkan skor kecepatan halaman dari 54 menjadi 90/100 (Google Lighthouse, desktop) melalui optimasi aset digital",
         "Memangkas waktu respons server sebesar 60% (dari 2,1 detik menjadi 0,8 detik) melalui optimasi kueri basis data"
       ],
       "tags": ["Web Development", "Laravel", "Performance Optimization", "Bug Fixing"]

@@ -15,7 +15,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <p class="section-label" data-i18n="about.label">Tentang Saya</p>
       <h2 class="text-3xl lg:text-4xl font-bold text-white" data-i18n="about.title">Perjalanan & Pengalaman</h2>
       <p class="text-white/45 mt-3 max-w-xl mx-auto text-sm leading-relaxed" data-i18n="about.subtitle">
-        Dari desainer grafis hingga full-stack developer — evolusi karir yang terus berkembang.
+        Dari desainer grafis, full-stack developer, hingga data & AI engineer — evolusi karir yang terus berkembang.
       </p>
     </div>
 
@@ -41,8 +41,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
               <p class="text-white/40 text-xs">{profileData.location}</p>
             </div>
           </div>
-          <p class="text-white/55 text-sm leading-relaxed">
-            {profileData.bio}
+          <p class="text-white/55 text-sm leading-relaxed" data-i18n="about.bio">
+            {profileData.bio.id}
           </p>
         </div>
 
@@ -128,7 +128,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
                 <!-- Card -->
                 <div class="glass glass-hover rounded-xl p-4 flex-1">
-                  <div class="flex flex-wrap items-start justify-between gap-2 mb-2">
+                  <div class={`flex flex-wrap items-start justify-between gap-2 ${job.highlights.length || job.tags.length ? 'mb-2' : ''}`}>
                     <div>
                       <h4 class="text-white font-semibold text-sm">{job.role}</h4>
                       <p class="text-blue-400 text-xs">{job.company}</p>
@@ -140,19 +140,23 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
                       <p class="text-white/30 text-xs mt-1">{job.period}</p>
                     </div>
                   </div>
-                  <ul class="space-y-1 mb-3">
-                    {job.highlights.slice(0, 3).map(h => (
-                      <li class="text-white/50 text-xs leading-relaxed flex items-start gap-1.5">
-                        <span class="text-blue-400/60 mt-0.5 shrink-0">▸</span>
-                        {h}
-                      </li>
-                    ))}
-                  </ul>
-                  <div class="flex flex-wrap gap-1.5">
-                    {job.tags.map(tag => (
-                      <span class="tag">{tag}</span>
-                    ))}
-                  </div>
+                  {job.highlights.length > 0 && (
+                    <ul class="space-y-1 mb-3">
+                      {job.highlights.slice(0, 3).map(h => (
+                        <li class="text-white/50 text-xs leading-relaxed flex items-start gap-1.5">
+                          <span class="text-blue-400/60 mt-0.5 shrink-0">▸</span>
+                          {h}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {job.tags.length > 0 && (
+                    <div class="flex flex-wrap gap-1.5">
+                      {job.tags.map(tag => (
+                        <span class="tag">{tag}</span>
+                      ))}
+                    </div>
+                  )}
                 </div>
               </div>
             ))}
